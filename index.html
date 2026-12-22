@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OV DJ – musik, speaker och matchen, för arenan</title>
+<meta name="description" content="OV DJ är lådan mellan er musik och arenans ljudanläggning. Puckspin är bordet där musiken styrs. Fri programvara.">
+<link rel="icon" href="img/puckspin.svg">
+<style>
+@font-face{font-family:Barlow;font-weight:500;src:url(fonts/Barlow-Medium.ttf)}
+@font-face{font-family:Barlow;font-weight:700;src:url(fonts/Barlow-Bold.ttf)}
+:root{--bg:#0e1d24;--deep:#0a1519;--ice:#eef3f4;--mut:#9fb3b8;--teal:#3dd6c4;--line:#1e3640}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ice);font:500 18px/1.55 Barlow,system-ui,sans-serif}
+a{color:var(--teal)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;gap:14px;padding:22px 0}
+header img{width:44px}
+header b{font-size:22px;letter-spacing:.02em}
+header nav{margin-left:auto;display:flex;gap:22px}
+header nav a{color:var(--mut);text-decoration:none}
+header nav a:hover{color:var(--ice)}
+.hero{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center;padding:40px 0 70px}
+h1{font-size:52px;line-height:1.05;margin:0 0 18px;font-weight:700}
+h1 em{font-style:normal;color:var(--teal)}
+.lead{color:var(--mut);font-size:21px;margin:0 0 28px}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;background:var(--teal);color:var(--deep);font-weight:700;text-decoration:none;margin-right:12px}
+.btn.ghost{background:none;color:var(--ice);border:1px solid var(--line)}
+.shot{border-radius:12px;border:1px solid var(--line);width:100%;display:block;box-shadow:0 20px 60px #0008}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font-size:34px;margin:0 0 10px}
+.sub{color:var(--mut);margin:0 0 34px;max-width:720px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{margin:0 0 6px;font-size:24px}
+.card .tag{color:var(--teal);font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+ul.f{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+ul.f li b{display:block;font-size:20px;margin-bottom:4px}
+ul.f li{color:var(--mut)}
+ul.f li b{color:var(--ice)}
+.row{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;margin-bottom:46px}
+.row.r{grid-template-columns:1fr 1.2fr}
+.row.r .shot{order:2}
+.row h3{font-size:26px;margin:0 0 8px}
+.row p{color:var(--mut);margin:0}
+.note{background:var(--deep);border-left:3px solid var(--teal);padding:18px 22px;border-radius:6px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:34px 0 50px;color:var(--mut);font-size:15px}
+footer p{margin:4px 0}
+@media(max-width:820px){.hero,.two,.row,.row.r{grid-template-columns:1fr}.row.r .shot{order:0}ul.f{grid-template-columns:1fr}h1{font-size:40px}header nav{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><img src="img/puckspin.svg" alt=""><b>OV DJ</b>
+<nav><a href="#vad">Vad det är</a><a href="#matchen">Under matchen</a><a href="#musiken">Musiken</a><a href="#kom-igang">Kom igång</a></nav></header>
+
+<div class="hero">
+<div>
+<h1>Musik, speaker och matchen. <em>För arenan.</em></h1>
+<p class="lead">OV DJ är lådan mellan er musik och arenans ljudanläggning. Puckspin är bordet där ni styr den: målsång, pausmusik, utvisningar och speakerns röst – en knapptryckning per ögonblick i matchen.</p>
+<a class="btn" href="#kom-igang">Kom igång</a><a class="btn ghost" href="https://github.com/fa1k3n/ovdj">Källkoden</a>
+</div>
+<img class="shot" src="img/in-game.png" alt="Puckspin under match: knappar med omslag, låten som spelas och speakerknappen">
+</div>
+
+<section id="vad">
+<h2>Två delar</h2>
+<p class="sub">Lådan står på arenan och spelar. Bordet kan vara en dator, en surfplatta, en telefon eller en Stream Deck – flera samtidigt.</p>
+<div class="two">
+<div class="card"><span class="tag">Lådan</span><h3>OV DJ</h3><p>"On venue DJ". Kopplas in i arenans ljudanläggning, spelar musiken, håller ordning på listorna och vet hur matchen står. Det är servern, <code>ovdj</code>.</p></div>
+<div class="card"><span class="tag">Bordet</span><h3>Puckspin</h3><p>Där musikansvarig jobbar: matchvyn, spellistan, mediabiblioteket och Stream Deck. Som program på datorn eller i webbläsaren.</p></div>
+</div>
+</section>
+
+<section id="matchen">
+<h2>Under matchen</h2>
+<p class="sub">Allt som händer i en match har sin knapp.</p>
+<ul class="f">
+<li><b>En knapp per ögonblick</b>Mål hemma, mål borta, utvisning, paus. Varje knapp har sin egen kö.</li>
+<li><b>Målsången tar över</b>Pausmusiken tystnar och kommer tillbaka där den var.</li>
+<li><b>Speakern</b>Musiken sänks så länge speakerknappen hålls nere.</li>
+<li><b>Mixar</b>Låtar som följer varandra med rent klipp, övertoning eller paus, och tonar ut i slutet.</li>
+<li><b>Matchprotokollet</b>Mål, utvisningar och laguppställningar från OVR, med ställning och klocka.</li>
+<li><b>Jämn ljudnivå</b>Låtarna mäts och spelas lika starkt, så ingen målsång skriker högre än resten.</li>
+</ul>
+</section>
+
+<section id="musiken">
+<h2>Förbered musiken</h2>
+<div class="row"><img class="shot" src="img/planning-timeline.png" alt="Spellistan som tidslinje"><div><h3>Spellistan</h3><p>Varje knapp är ett spår. Dra in låtar och hela mixar, klipp med saxen, dra i början och slut, lägg en övertoning mellan två låtar och lyssna med mellanslag.</p></div></div>
+<div class="row r"><img class="shot" src="img/media.png" alt="Mediabiblioteket med en låts vågform"><div><h3>Mediabiblioteket</h3><p>Hitta en låt i musikmappen, lyssna i hörlurarna och sätt var den börjar och slutar. Punkterna följer låten till varje spår den läggs i.</p></div></div>
+<p class="note">Arenan behöver sin egen musik och sina egna licenser för att spela den offentligt (STIM/SAMI). OV DJ spelar filer ni äger. Spotify kan användas för att lyssna och förbereda, inom Spotifys villkor.</p>
+</section>
+
+<section id="kom-igang">
+<h2>Kom igång</h2>
+<p class="sub">OV DJ och Puckspin installeras med ett paket på Fedora Linux. Hämta senaste versionen och installera:</p>
+<pre class="card"><code>sudo dnf install ./puckspin-*.rpm</code></pre>
+<p class="sub">Instruktioner, versioner och källkod finns på <a href="https://github.com/fa1k3n/ovdj">GitHub</a>. Det är fri programvara: använd den, ändra den och ge den vidare.</p>
+</section>
+
+<footer>
+<p><b>OV DJ</b> och <b>Puckspin</b> · Skapat av Johan Falkenström · Fri programvara under GNU GPL 3.</p>
+<p>Sharing is caring: ge det vidare till nästa klubbs DJ.</p>
+<p>Oberoende projekt, inte gjort eller godkänt av Svenska Ishockeyförbundet.</p>
+</footer>
+</div>
+</body>
+</html>
