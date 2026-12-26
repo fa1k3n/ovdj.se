@@ -27,13 +27,13 @@ After a restart of the computer, the songs, the shortcuts and the score are ther
 journalctl --user -u ovdj-engine -n 30
 ```
 
-On Windows: **Show the log (and the PIN)** in the menu of the icon. Correct the file. On Fedora the engine then starts by itself. On Windows, choose **Restart, with the setup as it is now**.
+On Windows: **Show the log (and the PIN)** in the menu of the icon. Correct the file and start the engine again, as it does not do so itself after such a mistake. On Fedora: `systemctl --user restart ovdj-engine`. On Windows, choose **Restart, with the setup as it is now**.
 
 **A phone cannot open the page.** Is it on the same network, and not on mobile data? Is `address = "0.0.0.0"` in the setup file? Is the firewall open? See [Phones and other computers](/en/manual/phones/).
 
 **The PIN is wrong.** It changes every five minutes and after each pairing. Look at the newest one.
 
-**A song does not show in Media.** Is it in the folder that `media` names, or in `Music` without a setup file? A folder called `Musik` is not found by itself. MP3, FLAC, WAV, Ogg, Opus and M4A show. A big folder takes a while the first time.
+**A song does not show in Media.** Is it in the folder that `media` names, or in your music folder without a setup file? MP3, FLAC, WAV, Ogg, Opus and M4A show. A big folder takes a while the first time.
 
 **The Stream Deck stays dark.** Quit Elgato's app and Companion. Is **Stream Deck** switched on in Setup? Take the cable out and put it back.
 

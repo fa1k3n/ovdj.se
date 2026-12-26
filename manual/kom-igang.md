@@ -38,7 +38,7 @@ Motorn på Windows är ny och lite provad. Prova den ordentligt före en match.
 
 ## Dina låtar
 
-Motorn spelar låtarna i mappen `Music` i din hemmapp. **På ett svenskt Fedora heter mappen oftast `Musik`.** Skriv då dess namn i [inställningsfilen](/manual/default-toml/). En ny låt syns i appen inom några sekunder.
+Motorn spelar låtarna i din musikmapp: `Musik` på ett svenskt Fedora, annars oftast `Music`. Ligger låtarna någon annanstans skriver du mappens namn i [inställningsfilen](/manual/default-toml/). En ny låt syns i appen inom några sekunder.
 
 Mappar hjälper. Rundturen och webbskärmen känner till de här:
 

@@ -27,13 +27,13 @@ Efter en omstart av datorn finns låtarna, genvägarna och ställningen kvar. In
 journalctl --user -u ovdj-engine -n 30
 ```
 
-På Windows: **Show the log (and the PIN)** i ikonens meny. Rätta filen. På Fedora startar motorn sedan av sig själv. På Windows väljer du **Restart, with the setup as it is now**.
+På Windows: **Show the log (and the PIN)** i ikonens meny. Rätta filen och starta motorn igen, för det gör den inte själv efter ett sådant fel. På Fedora: `systemctl --user restart ovdj-engine`. På Windows väljer du **Restart, with the setup as it is now**.
 
 **En telefon kan inte öppna sidan.** Är den på samma nät, och inte på mobildata? Står det `address = "0.0.0.0"` i inställningsfilen? Är brandväggen öppen? Se [Telefoner och fler datorer](/manual/telefoner/).
 
 **PIN-koden är fel.** Den byts var femte minut och efter varje ihopparning. Titta på den senaste.
 
-**En låt syns inte i Media.** Ligger den i mappen som `media` säger, eller i `Music` utan inställningsfil? En mapp som heter `Musik` hittas inte av sig själv. MP3, FLAC, WAV, Ogg, Opus och M4A syns. En stor mapp tar en stund första gången.
+**En låt syns inte i Media.** Ligger den i mappen som `media` säger, eller i din musikmapp utan inställningsfil? MP3, FLAC, WAV, Ogg, Opus och M4A syns. En stor mapp tar en stund första gången.
 
 **Stream Deck är mörkt.** Avsluta Elgatos app och Companion. Är **Stream Deck** på i Ställ in? Dra ur kabeln och sätt i den igen.
 
