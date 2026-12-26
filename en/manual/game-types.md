@@ -43,9 +43,19 @@ The game types that come with the program today are for hockey. For bandy, figur
 
 The strip with the score is for games. Leave it alone.
 
+### Handball and basketball
+
+1. Make a lane for each thing that happens: goals, 7-metre throw and time-out, or the starting five, free throws and the quarter break.
+2. In **Media**, choose only the part of the song that has time to play before the game goes on, for example twelve seconds.
+3. Make the horn, the cheer, the basket and the three-pointer with **+ Add a sound effect**, so that they sound on top of the music.
+4. Choose a part of one minute for the time-out. Then the music is over when the time-out is.
+5. Handball: make the game format 2 × 30 minutes, see below. If you start the clock by hand, **One minute left of a period** can tell you.
+6. Basketball: the game format has at most three periods today. Use OV DJ for the music and the hall's own board for the clock.
+7. Save it all as a game type.
+
 ### Periods
 
-Under **Game format** you choose how many periods there are and how long they last. **+ Own…** makes a new one, for example 2 × 45 minutes.
+Under **Game format** you choose how many periods there are and how long they last. **+ Own…** makes a new one, for example 2 × 45 minutes. Three periods is the most.
 
 ## Make In-game your own
 

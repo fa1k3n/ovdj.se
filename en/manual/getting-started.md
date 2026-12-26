@@ -5,7 +5,7 @@ other: /manual/kom-igang/
 ---
 ## What you need
 
-- A computer that plays, with Fedora Linux or with Windows 10 or 11. A Raspberry Pi 4 works too: see [The box and the phones](/en/manual/box-and-phones/).
+- A computer that plays, with Fedora Linux or with Windows 10 or 11. A Raspberry Pi 4 works too: see [A small player to take along](/en/manual/phones/#a-small-player-to-take-along).
 - A cable from it to the arena's sound system. A USB sound card gives better sound than most headphone jacks.
 - Your own songs as files. MP3, FLAC, WAV, Ogg, Opus and M4A play.
 - The licences your arena needs to play music in public. In Sweden that is STIM and SAMI.

@@ -19,7 +19,7 @@ Listening at home, finding songs and planning. Then get the songs as files for t
 
 ## Log in
 
-You need Spotify Premium, and Firefox on the box. The box must run Fedora on an ordinary PC: Spotify does not play from a box on Windows or a Raspberry Pi.
+You need Spotify Premium, and Firefox on the computer that plays. It must be an ordinary PC with Fedora: Spotify does not play from Windows or a Raspberry Pi.
 
 1. Make an app of your own at [developer.spotify.com](https://developer.spotify.com) with the redirect URI `http://127.0.0.1:8898/login`.
 2. Stop the engine and give it the app's Client ID once. Press <kbd>Ctrl+C</kbd> when it has started, and start the engine again:

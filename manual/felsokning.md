@@ -9,13 +9,13 @@ other: /en/manual/troubleshooting/
 |---|---|
 | Inget ljud | Är det en **blå ram** runt skärmen? Tryck på hörlursknappen. Är det en **röd prick** vid Mixer? Något är tystat. Är förstärkaren på? |
 | "Ljudet försvann på …" | Sätt tillbaka ljudkortets kabel, eller tryck på **Byt till reserven**. |
-| **Ingen kontakt** | Lådan spelar vidare. Använd en annan skärm, eller gå till lådan. Appen ansluter igen av sig själv. |
+| **Ingen kontakt** | Musiken fortsätter. Använd en annan skärm, eller gå till datorn som spelar. Appen ansluter igen av sig själv. |
 | "Kom inte fram · tryck igen" | Trycket kom inte fram. Tryck igen. Det spelas aldrig för sent av sig självt. |
 | Fel låt | **Stoppa nu**, och sedan rätt genväg. |
 | **SAKNAS** | Filen är borta från musikmappen. Tryck på en annan genväg. |
 | Musiken är fortfarande låg | **Speaker** är på. Tryck på den. |
 
-Efter en omstart av lådan finns låtarna, genvägarna och ställningen kvar. Inget spelas av sig självt: tryck på en genväg.
+Efter en omstart av datorn finns låtarna, genvägarna och ställningen kvar. Inget spelas av sig självt: tryck på en genväg.
 
 ## Före matchen
 
@@ -29,7 +29,7 @@ journalctl --user -u ovdj-engine -n 30
 
 På Windows: **Show the log (and the PIN)** i ikonens meny. Rätta filen. På Fedora startar motorn sedan av sig själv. På Windows väljer du **Restart, with the setup as it is now**.
 
-**En telefon kan inte öppna sidan.** Är den på samma nät, och inte på mobildata? Står det `address = "0.0.0.0"` i inställningsfilen? Är brandväggen öppen? Se [Lådan och telefonerna](/manual/lada-och-telefoner/).
+**En telefon kan inte öppna sidan.** Är den på samma nät, och inte på mobildata? Står det `address = "0.0.0.0"` i inställningsfilen? Är brandväggen öppen? Se [Telefoner och fler datorer](/manual/telefoner/).
 
 **PIN-koden är fel.** Den byts var femte minut och efter varje ihopparning. Titta på den senaste.
 
@@ -43,7 +43,7 @@ På Windows: **Show the log (and the PIN)** i ikonens meny. Rätta filen. På Fe
 
 **Det knastrar.** Står `buffer` i inställningsfilen, ta bort den eller skriv en högre siffra.
 
-**Spotify spelar inte.** Se [Spotify](/manual/spotify/). Det spelas inte från en låda med Windows eller en Raspberry Pi.
+**Spotify spelar inte.** Se [Spotify](/manual/spotify/). Det spelas inte från Windows eller en Raspberry Pi.
 
 ## Berätta för oss
 

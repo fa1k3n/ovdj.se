@@ -29,4 +29,4 @@ At a training session or a party that is not to be reported, switch on **Private
 
 ## Who may see it
 
-Only OV DJ Desktop on the box, until you let another paired computer in under **Who may see this**.
+Only OV DJ Desktop on the computer that plays, until you let another paired computer in under **Who may see this**.

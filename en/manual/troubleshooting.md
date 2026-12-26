@@ -9,13 +9,13 @@ other: /manual/felsokning/
 |---|---|
 | No sound | Is a **blue frame** round the screen? Press the headphones button. Is there a **red dot** at Mixer? Something is muted. Is the amplifier on? |
 | "Sound lost on …" | Put the sound card's cable back, or press **Switch to standby**. |
-| **Offline — reconnecting…** | The box plays on. Use another screen, or go to the box. The app connects again by itself. |
+| **Offline — reconnecting…** | The music goes on. Use another screen, or go to the computer that plays. The app connects again by itself. |
 | "Not delivered · press again" | The press did not arrive. Press again. It never plays late by itself. |
 | The wrong song | **Stop now**, and then the right shortcut. |
 | **MISSING** | The file is gone from the music folder. Press another shortcut. |
 | The music stays low | **Announce** is on. Press it. |
 
-After a restart of the box, the songs, the shortcuts and the score are there. Nothing plays by itself: press a shortcut.
+After a restart of the computer, the songs, the shortcuts and the score are there. Nothing plays by itself: press a shortcut.
 
 ## Before the game
 
@@ -29,7 +29,7 @@ journalctl --user -u ovdj-engine -n 30
 
 On Windows: **Show the log (and the PIN)** in the menu of the icon. Correct the file. On Fedora the engine then starts by itself. On Windows, choose **Restart, with the setup as it is now**.
 
-**A phone cannot open the page.** Is it on the same network, and not on mobile data? Is `address = "0.0.0.0"` in the setup file? Is the firewall open? See [The box and the phones](/en/manual/box-and-phones/).
+**A phone cannot open the page.** Is it on the same network, and not on mobile data? Is `address = "0.0.0.0"` in the setup file? Is the firewall open? See [Phones and other computers](/en/manual/phones/).
 
 **The PIN is wrong.** It changes every five minutes and after each pairing. Look at the newest one.
 
@@ -43,7 +43,7 @@ On Windows: **Show the log (and the PIN)** in the menu of the icon. Correct the 
 
 **It crackles.** If `buffer` is in the setup file, take it away or use a higher number.
 
-**Spotify does not play.** See [Spotify](/en/manual/spotify/). It does not play from a box on Windows or a Raspberry Pi.
+**Spotify does not play.** See [Spotify](/en/manual/spotify/). It does not play from Windows or a Raspberry Pi.
 
 ## Tell us
 
