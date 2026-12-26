@@ -3,7 +3,7 @@ title: The setup file, default.toml
 description: "The venue's setup file: the music folder, the loudspeakers, the headphones and who gets in."
 other: /manual/default-toml/
 ---
-What belongs to the venue is in one text file on the computer that plays: where the songs are, which loudspeakers to use, and who gets in. Without it the engine plays the folder `Music` in your home folder to the computer's own sound output, and lets only that computer in.
+What belongs to the venue is in one text file on the computer that plays: where the songs are, which loudspeakers to use, and who gets in. Without it the engine plays your music folder to the computer's own sound output, and lets only that computer in.
 
 | | The file |
 |---|---|

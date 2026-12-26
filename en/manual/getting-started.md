@@ -38,7 +38,7 @@ The engine on Windows is new and little tried. Try it well before a game.
 
 ## Your songs
 
-The engine plays the songs in the folder `Music` in your home folder. If your folder has another name, such as `Musik` on a Fedora in Swedish, write it in [the setup file](/en/manual/default-toml/). A new song shows in the app within some seconds.
+The engine plays the songs in your music folder: `Music`, or what it is called in your language on Fedora, such as `Musik` in Swedish. If the songs are somewhere else, write that folder in [the setup file](/en/manual/default-toml/). A new song shows in the app within some seconds.
 
 Folders help. The tour and the web screen know these:
 

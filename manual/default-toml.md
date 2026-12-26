@@ -3,7 +3,7 @@ title: Inställningsfilen, default.toml
 description: "Arenans inställningsfil: musikmappen, högtalarna, hörlurarna och vem som kommer in."
 other: /en/manual/default-toml/
 ---
-Det som hör till arenan står i en enda textfil på datorn som spelar: var låtarna finns, vilka högtalare som används och vem som kommer in. Utan den spelar motorn mappen `Music` i din hemmapp på datorns egen ljudutgång, och släpper bara in den datorn.
+Det som hör till arenan står i en enda textfil på datorn som spelar: var låtarna finns, vilka högtalare som används och vem som kommer in. Utan den spelar motorn din musikmapp på datorns egen ljudutgång, och släpper bara in den datorn.
 
 | | Filen |
 |---|---|
