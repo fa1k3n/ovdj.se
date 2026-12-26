@@ -1,0 +1,13 @@
+title: On Venue DJ
+url: https://ovdj.se
+permalink: pretty
+exclude: [README.md]
+defaults:
+  - scope: {path: ""}
+    values: {layout: base, lang: sv}
+  - scope: {path: "en"}
+    values: {lang: en}
+  - scope: {path: "manual"}
+    values: {layout: manual}
+  - scope: {path: "en/manual"}
+    values: {layout: manual, lang: en}

@@ -1,0 +1,44 @@
+sv:
+  home: /
+  manual: /manual/
+  nav: [{t: Vad det är, u: "/#vad"}, {t: Sporter, u: "/#sporter"}, {t: Under matchen, u: "/#matchen"}, {t: Förbered, u: "/#musiken"}, {t: Kom igång, u: "/#kom-igang"}]
+  man: Manual
+  other: In English
+  contents: Innehåll
+  prev: Föregående
+  next: Nästa
+  made: "Skapat av Johan Falkenström · Fri programvara under GNU GPL 3."
+  share: "Sharing is caring: ge det vidare till nästa klubbs DJ."
+  free: "Oberoende projekt, inte gjort eller godkänt av Svenska Ishockeyförbundet, Spotify, UNICEF eller någon annan som nämns här."
+  give:
+    t: "Gillar du OV DJ? Ge en gåva till UNICEF"
+    p: "OV DJ kostar inget. Vill du ge något ändå, ge det till barnen. Pengarna går direkt till UNICEF Sverige, aldrig genom oss."
+    b: Ge i OV DJ:s insamling
+    app: Öppna Swish
+    num: "Swish 902 00 17, UNICEF Sverige"
+    alt: "QR-kod för Swish till 902 00 17, UNICEF Sverige"
+    toapp: "Öppna Swish på den här telefonen"
+    toqr: "Visa QR-koden"
+    swap: "Byt mellan QR-koden och knappen"
+en:
+  home: /en/
+  manual: /en/manual/
+  nav: [{t: What it is, u: "/en/#what"}, {t: Sports, u: "/en/#sports"}, {t: During the game, u: "/en/#game"}, {t: Prepare, u: "/en/#music"}, {t: Get started, u: "/en/#start"}]
+  man: Manual
+  other: På svenska
+  contents: Contents
+  prev: Previous
+  next: Next
+  made: "Created by Johan Falkenström · Free software under the GNU GPL 3."
+  share: "Sharing is caring: pass it on to the next club's DJ."
+  free: "An independent project, not made or approved by the Swedish Ice Hockey Association, Spotify, UNICEF or anyone else named here."
+  give:
+    t: "Like OV DJ? Give a gift to UNICEF"
+    p: "OV DJ costs nothing. If you want to give something anyway, give it to the children. The money goes straight to UNICEF Sweden, never through us."
+    b: Give to the OV DJ fundraiser
+    app: Open Swish
+    num: "Swish 902 00 17, UNICEF Sweden (Swedish accounts)"
+    alt: "QR code for Swish to 902 00 17, UNICEF Sweden"
+    toapp: "Open Swish on this phone"
+    toqr: "Show the QR code"
+    swap: "Switch between the QR code and the button"

@@ -1,111 +1,93 @@
-<!DOCTYPE html>
-<html lang="sv">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>On Venue DJ – musik, speaker och matchprotokoll, för arenan</title>
-<meta name="description" content="OV DJ är länken mellan er musik och arenans ljudanläggning. OV DJ Desktop och OV DJ Web är där musiken styrs. Fri programvara.">
-<link rel="icon" href="img/ovdj.svg">
-<style>
-@font-face{font-family:Barlow;font-weight:500;src:url(fonts/Barlow-Medium.ttf)}
-@font-face{font-family:Barlow;font-weight:700;src:url(fonts/Barlow-Bold.ttf)}
-:root{--bg:#0e1d24;--deep:#0a1519;--ice:#eef3f4;--mut:#9fb3b8;--teal:#3dd6c4;--line:#1e3640}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ice);font:500 18px/1.55 Barlow,system-ui,sans-serif}
-a{color:var(--teal)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{display:flex;align-items:center;gap:14px;padding:22px 0}
-header img{width:44px}
-header b{font-size:22px;letter-spacing:.02em}
-header nav{margin-left:auto;display:flex;gap:22px}
-header nav a{color:var(--mut);text-decoration:none}
-header nav a:hover{color:var(--ice)}
-.hero{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center;padding:40px 0 70px}
-h1{font-size:52px;line-height:1.05;margin:0 0 18px;font-weight:700}
-h1 em{font-style:normal;color:var(--teal)}
-.lead{color:var(--mut);font-size:21px;margin:0 0 28px}
-.btn{display:inline-block;padding:13px 22px;border-radius:10px;background:var(--teal);color:var(--deep);font-weight:700;text-decoration:none;margin-right:12px}
-.btn.ghost{background:none;color:var(--ice);border:1px solid var(--line)}
-.shot{border-radius:12px;border:1px solid var(--line);width:100%;display:block;box-shadow:0 20px 60px #0008}
-section{padding:60px 0;border-top:1px solid var(--line)}
-h2{font-size:34px;margin:0 0 10px}
-.sub{color:var(--mut);margin:0 0 34px;max-width:720px}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.card{background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:26px}
-.card h3{margin:0 0 6px;font-size:24px}
-.card .tag{color:var(--teal);font-size:15px;letter-spacing:.08em;text-transform:uppercase}
-ul.f{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-ul.f li b{display:block;font-size:20px;margin-bottom:4px}
-ul.f li{color:var(--mut)}
-ul.f li b{color:var(--ice)}
-.row{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;margin-bottom:46px}
-.row.r{grid-template-columns:1fr 1.2fr}
-.row.r .shot{order:2}
-.row h3{font-size:26px;margin:0 0 8px}
-.row p{color:var(--mut);margin:0}
-.note{background:var(--deep);border-left:3px solid var(--teal);padding:18px 22px;border-radius:6px;color:var(--mut)}
-footer{border-top:1px solid var(--line);padding:34px 0 50px;color:var(--mut);font-size:15px}
-footer p{margin:4px 0}
-@media(max-width:820px){.hero,.three,.row,.row.r{grid-template-columns:1fr}.row.r .shot{order:0}ul.f{grid-template-columns:1fr}h1{font-size:40px}header nav{display:none}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header><img src="img/ovdj.svg" alt=""><b>On Venue DJ</b>
-<nav><a href="#vad">Vad det är</a><a href="#matchen">Under matchen</a><a href="#musiken">Musiken</a><a href="#kom-igang">Kom igång</a></nav></header>
-
+---
+title: On Venue DJ – musiken till matchen och showen
+description: "OV DJ spelar musiken på matcher och shower: mållåtar, entrémusik och pausmusik med ett tryck. Styr den från datorn, telefonen eller ett Stream Deck. Fri programvara."
+lang: sv
+permalink: /
+other: /en/
+---
 <div class="hero">
 <div>
-<h1>Musik, speaker och matchprotokoll. <em>För arenan.</em></h1>
-<p class="lead">On Venue DJ (OV DJ) är länken mellan er musik och arenans ljudanläggning. Ni styr den från datorn, surfplattan eller telefonen: målsång, pausmusik, utvisningsmusik och speakerns röst – rätt musik i rätt ögonblick, med en genväg. Mål, utvisningar och ställning kommer direkt från OVR.</p>
-<a class="btn" href="#kom-igang">Kom igång</a><a class="btn ghost" href="https://github.com/fa1k3n/ovdj">Källkoden</a>
+<h1>Rätt musik i rätt ögonblick. <em>För matchen och showen.</em></h1>
+<p class="lead">On Venue DJ (OV DJ) spelar mållåten, entrémusiken och pausmusiken i samma sekund som du trycker. En dator kopplas till högtalarna, och ni styr den från datorn, surfplattan, telefonen eller ett Stream Deck.</p>
+<a class="btn" href="#kom-igang">Kom igång</a><a class="btn ghost" href="/manual/">Manualen</a>
 </div>
-<img class="shot" src="img/in-game.png" alt="OV DJ Desktop under match: genvägar med omslag, låten som spelas och speakerknappen">
+{% include shot.html f="in-game" alt="OV DJ Desktop under en match: genvägar med omslag, låten som spelas och Speaker" %}
 </div>
 
 <section id="vad">
-<h2>Tre delar</h2>
-<p class="sub">Motorn står på arenan och spelar. Den styrs från en dator, en surfplatta, en telefon eller en Stream Deck – flera samtidigt.</p>
+<h2>En låda i arenan, skärmar där ni behöver dem</h2>
+<p class="sub">Motorn går på en dator som är kopplad till ljudanläggningen. Flera skärmar kan styra den samtidigt, och om en av dem försvinner spelar musiken vidare.</p>
 <div class="three">
-<div class="card"><span class="tag">Motorn</span><h3>OV DJ Engine</h3><p>Kopplas in i arenans ljudanläggning, spelar musiken, håller ordning på listorna och vet hur matchen står. Det är servern, <code>ovdj-engine</code>.</p></div>
-<div class="card"><span class="tag">På datorn</span><h3>OV DJ Desktop</h3><p>Programmet där musikansvarig jobbar: matchvyn, spellistan, mediabiblioteket och Stream Deck.</p></div>
-<div class="card"><span class="tag">I webbläsaren</span><h3>OV DJ Web</h3><p>Genvägarna och matchprotokollet på en surfplatta eller en telefon. Inget att installera: motorn visar sidan.</p></div>
+<div class="card"><span class="tag">I lådan</span><h3>OV DJ Engine</h3><p>Spelar musiken, håller ordning på låtarna och vet hur matchen står. På Fedora Linux, Windows eller en Raspberry Pi.</p></div>
+<div class="card"><span class="tag">På datorn</span><h3>OV DJ Desktop</h3><p>Där du förbereder musiken och spelar matchen. Det styr också Stream Deck och DJ-kontroller.</p></div>
+<div class="card"><span class="tag">I webbläsaren</span><h3>OV DJ Web</h3><p>Genvägarna och matchprotokollet på en telefon eller surfplatta. Inget att installera.</p></div>
 </div>
+</section>
+
+<section id="sporter">
+<div class="row" style="margin:0"><img class="shot" src="/img/sv/splash.webp" alt="Startbilden: en puck, en skridsko och en bandyboll far runt skivan" loading="lazy"><div><h2>Samma låda, olika kvällar</h2><p>Ni gör knapparna som er kväll behöver och sparar dem till nästa gång. Se hur det kan vara på <a href="#ishockey">en hockeymatch</a> och på <a href="#wrestling">en wrestlingshow</a>. Bandy, konståkning och andra hallsporter är planerade.</p></div></div>
+</section>
+
+<section id="ishockey">
+<h2>Ishockey</h2>
+<p class="sub">Det blir mål. Du trycker en gång, och hemmalagets låt fyller hallen innan spelarna har hunnit krama om varandra.</p>
+<div class="row">{% include shot.html f="game-sheet" alt="En hockeymatch: genvägar för mål, utvisning och powerplay, och matchprotokollet under" %}<div><h3>Matchprotokollet framför dig</h3><p>Mål, utvisningar och laguppställningar kommer från OVR, förbundets matchtjänst. Klicka på en rad när speakern har läst upp den, så syns det vad som är kvar.</p></div></div>
+<ul class="f">
+<li><b>Mållåtar</b>En för hemmalaget, en för bortalaget, och en egen för varje spelare om ni vill.</li>
+<li><b>Utvisning och powerplay</b>Varsin knapp, och nästa tryck spelar nästa låt.</li>
+<li><b>Vid varje avblåsning</b>Pausmusiken går vidare från låt till låt tills du stoppar den.</li>
+<li><b>Speakern</b>Ett tryck sänker musiken, ett till höjer den igen.</li>
+<li><b>Inget glöms</b>Nedräkning till intåget, och ett larm när det är en minut kvar av perioden.</li>
+<li><b>Efter matchen</b>Listan över allt som spelades är klar, till STIM och SAMI.</li>
+</ul>
+</section>
+
+<section id="wrestling">
+<h2>Wrestling</h2>
+<p class="sub">Ljuset går ner och publiken väntar. Du trycker, och entrémusiken slår till på första taktslaget.</p>
+<div class="row">{% include shot.html f="wrestling" alt="En wrestlingshow: en knapp för varje wrestler, kvällens program, pausmusik, gonggong och jubel. Sister Static har just brutit in" %}<div><h3>En knapp för varje wrestler</h3><p>Namnet och omslaget syns på knappen, så du träffar rätt i mörkret. Här har Sister Static just brutit in i en annan entré.</p></div></div>
+<ul class="f">
+<li><b>Entrén</b>Musiken börjar precis där du har valt: första taktslaget, refrängen eller skriket.</li>
+<li><b>Avbrottet</b>Någon stormar in. Ett tryck, och den nya låten tar över direkt.</li>
+<li><b>Först en smäll</b>Lägg krossat glas eller en klocka före låten, så spelas de som en, på samma tryck.</li>
+<li><b>Gonggongen och publiken</b>Effekterna hörs ovanpå musiken.</li>
+<li><b>Kvällens program</b>Lägg entréerna i matchernas ordning. Nästa tryck spelar nästa entré.</li>
+<li><b>Vinnaren</b>Tryck på vinnarens knapp igen. Ringannonsören får musiken sänkt med ett tryck.</li>
+</ul>
+<div class="pic2">{% include shot.html f="wrestling-deck" alt="Knapparna på ett Stream Deck med samma wrestlers, gonggongen och jublet" %}</div>
+<p class="sub" style="margin:18px 0 0">Allt går på en bärbar dator vid ringen. Koppla in ett Stream Deck, eller använd telefonen som fjärrkontroll.</p>
+<p class="soon"><b>Kommer senare:</b> en färdig uppsättning för wrestling. I dag gör ni knapparna själva, och <a href="/manual/matchtyper/#en-wrestlingshow">manualen visar hur</a>.</p>
 </section>
 
 <section id="matchen">
 <h2>Under matchen</h2>
-<p class="sub">Ni bestämmer själva vilka spår ni har. Varje spår får en genväg under matchen.</p>
+<p class="sub">Varje sak som händer har en stor knapp. Ni bestämmer vilka, och var de sitter.</p>
 <ul class="f">
-<li><b>Era egna spår</b>Ni sätter upp de spår ni behöver – till exempel målsång hemma, målsång borta, utvisning och paus. Varje spår spelar nästa låt i sin lista.</li>
-<li><b>Läs in från fil</b>Spara uppsättningen i en fil och läs in den igen – en för varje lag, åldersklass eller arena.</li>
-<li><b>Målsången tar över</b>Pausmusiken tystnar och kommer tillbaka där den var.</li>
-<li><b>Speakern</b>Musiken sänks så länge speakerknappen hålls nere.</li>
-<li><b>Matchprotokollet</b>Mål, utvisningar och laguppställningar från OVR, med ställning och klocka.</li>
-<li><b>Jämn ljudnivå</b>Låtarna mäts och spelas lika starkt, så ingen målsång skriker högre än resten.</li>
+<li><b>Mållåten tar över</b>Pausmusiken tystnar och kommer tillbaka där den var.</li>
+<li><b>Mjuka övergångar</b>Lämna över från mållåt till pausmusik med en övertoning, eller på takten.</li>
+<li><b>Speaker</b>Musiken sänks när speakern pratar. Med mikrofon hörs rösten i arenan.</li>
+<li><b>Ljudeffekter</b>Tutan och publiken hörs ovanpå musiken.</li>
+<li><b>Lika starka låtar</b>Låtarna mäts och spelas lika starkt, så ingen mållåt skriker högre än resten.</li>
+<li><b>Lyssna först</b>Hör nästa låt i hörlurarna innan arenan gör det.</li>
 </ul>
-<div class="row" style="margin:46px 0 0"><img class="shot" src="img/game-sheet.png" alt="Matchprotokollet under genvägarna: mål, utvisningar och timeout från OVR"><div><h3>Matchprotokollet</h3><p>Under genvägarna: mål, utvisningar och timeouts från OVR när de händer, med spelare och assist. Klicka på en rad när speakern har läst upp den, så syns vad som är kvar att läsa.</p></div></div>
+<div class="duo">{% include shot.html f="deck" alt="Knapparna på ett Stream Deck: genvägarna, Stoppa musiken, Speaker och tiden som är kvar" %}{% include shot.html f="phone" alt="OV DJ Web på en telefon" %}</div>
+<p class="sub">Spela på det som passar er: ett Stream Deck, en DJ-kontroll, ett jogghjul, en surfplatta eller telefonen i handen.</p>
 </section>
 
 <section id="musiken">
-<h2>Förbered musiken</h2>
-<div class="row"><img class="shot" src="img/planning-timeline.png" alt="Spellistan som tidslinje"><div><h3>Spellistan</h3><p>Här sätter ni upp spåren: lägg till, ta bort och byt ordning. Dra in låtar och hela mixar, klipp med saxen, dra i början och slut, lägg en övertoning mellan två låtar och lyssna med mellanslag.</p></div></div>
-<div class="row r"><img class="shot" src="img/media.png" alt="Mediabiblioteket med en låts vågform"><div><h3>Mediabiblioteket</h3><p>Hitta en låt i musikmappen, lyssna i hörlurarna och sätt var den börjar och slutar. Punkterna följer låten till varje spår den läggs i.</p></div></div>
-<p class="note">Arenan behöver sin egen musik och sina egna licenser för att spela den offentligt (STIM/SAMI). OV DJ spelar filer ni äger. Spotify kan användas för att lyssna och förbereda, inom Spotifys villkor.</p>
+<h2>Förbered i lugn och ro</h2>
+<div class="row">{% include shot.html f="set-list" alt="Låtlistan: varje rad är ett spår, varje omslag ett tryck" %}<div><h3>Låtlistan</h3><p>Varje rad är ett spår och varje omslag är ett tryck. Dra in låtar, byt ordning, och gör mixar i tidslinjen med sax och övertoning.</p></div></div>
+<div class="row r">{% include shot.html f="media" alt="Media: låtarna, spåren och en låt med sin vågform" %}<div><h3>Media</h3><p>Hitta en låt i musikmappen, välj vilken del som ska spelas och hur starkt. Dra den sedan till ett spår.</p></div></div>
+<div class="row">{% include shot.html f="mixer" alt="Mixer med ett reglage för musiken, ett för effekterna och Master" %}<div><h3>Mixern</h3><p>Ett reglage för musiken, ett för effekterna och ett för allt. Tysta en buss, eller lyssna på den i hörlurarna.</p></div></div>
+<div class="row r">{% include shot.html f="automation" alt="Automation och larm: en lista med det som sker av sig självt" %}<div><h3>Automation &amp; larm</h3><p>Mållåten när OVR rapporterar målet, en egen låt för varje spelare, nedräkning till intåget, och ett larm när det är en minut kvar. Eller skriv ett eget skript.</p></div></div>
+<div class="row">{% include shot.html f="setup-admin" alt="Musikrapporten: matcherna och låtarna som har spelats" %}<div><h3>Musikrapporten</h3><p>Allt som arenan hör skrivs upp. Spara det som ett kalkylblad till rapporten till STIM och SAMI, eller visa sponsorn hur ofta jingeln hördes.</p></div></div>
+<p class="note">Arenan behöver sin egen musik och sina egna licenser för att spela den offentligt (STIM och SAMI). OV DJ spelar filer ni har. Spotify är bara för privat lyssning, till exempel när du planerar hemma: <a href="/manual/spotify/">reglerna</a>.</p>
 </section>
 
 <section id="kom-igang">
 <h2>Kom igång</h2>
-<p class="sub">På Fedora Linux är OV DJ Desktop och OV DJ Engine var sitt paket. Hämta senaste versionen och installera båda, eller bara det ni behöver på datorn. För Windows finns ett installationsprogram.</p>
-<pre class="card"><code>sudo dnf install ./ovdj-*.rpm</code></pre>
-<p class="sub">Instruktioner, versioner och källkod finns på <a href="https://github.com/fa1k3n/ovdj">GitHub</a>. Det är fri programvara: använd den, ändra den och ge den vidare.</p>
+<p class="sub">Hämta <a href="https://github.com/fa1k3n/ovdj/releases/tag/nightly">den senaste versionen</a> för Fedora Linux, Windows eller Raspberry Pi. På Fedora:</p>
+<pre><code>sudo dnf install ./ovdj-*.fc45.x86_64.rpm
+systemctl --user enable --now ovdj-engine</code></pre>
+<p class="sub">OV DJ byggs fortfarande, så prova det ordentligt före en match. En rundtur visar dig runt första gången, och <a href="/manual/kom-igang/">manualen</a> tar dig vidare. Källkoden finns på <a href="https://github.com/fa1k3n/ovdj">GitHub</a>. Det är fri programvara: använd den, ändra den och ge den vidare.</p>
 </section>
-
-<footer>
-<p><b>On Venue DJ</b> · Skapat av Johan Falkenström · Fri programvara under GNU GPL 3.</p>
-<p>Sharing is caring: ge det vidare till nästa klubbs DJ.</p>
-<p>Oberoende projekt, inte gjort eller godkänt av Svenska Ishockeyförbundet.</p>
-</footer>
-</div>
-</body>
-</html>
