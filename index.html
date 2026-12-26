@@ -1,14 +1,14 @@
 ---
-title: On Venue DJ – musiken i ishallen
-description: OV DJ spelar musiken på matcher och evenemang på is, från arenans egen låda. Styr den från datorn, telefonen eller ett Stream Deck. Fri programvara.
+title: On Venue DJ – musiken till matchen och showen
+description: "OV DJ spelar musiken på matcher och shower: mållåtar, entrémusik och pausmusik med ett tryck. Styr den från datorn, telefonen eller ett Stream Deck. Fri programvara."
 lang: sv
 permalink: /
 other: /en/
 ---
 <div class="hero">
 <div>
-<h1>Rätt musik i rätt ögonblick. <em>För ishallen.</em></h1>
-<p class="lead">On Venue DJ (OV DJ) spelar musiken i arenan: mållåten, pausmusiken och intåget, med ett tryck. En låda kopplas till högtalarna, och ni styr den från datorn, surfplattan, telefonen eller ett Stream Deck.</p>
+<h1>Rätt musik i rätt ögonblick. <em>För matchen och showen.</em></h1>
+<p class="lead">On Venue DJ (OV DJ) spelar mållåten, entrémusiken och pausmusiken i samma sekund som du trycker. En dator kopplas till högtalarna, och ni styr den från datorn, surfplattan, telefonen eller ett Stream Deck.</p>
 <a class="btn" href="#kom-igang">Kom igång</a><a class="btn ghost" href="/manual/">Manualen</a>
 </div>
 {% include shot.html f="in-game" alt="OV DJ Desktop under en match: genvägar med omslag, låten som spelas och Speaker" %}
@@ -22,7 +22,41 @@ other: /en/
 <div class="card"><span class="tag">På datorn</span><h3>OV DJ Desktop</h3><p>Där du förbereder musiken och spelar matchen. Det styr också Stream Deck och DJ-kontroller.</p></div>
 <div class="card"><span class="tag">I webbläsaren</span><h3>OV DJ Web</h3><p>Genvägarna och matchprotokollet på en telefon eller surfplatta. Inget att installera.</p></div>
 </div>
-<div class="row" style="margin:56px 0 0"><img class="shot" src="/img/sv/splash.webp" alt="Startbilden: en puck, en skridsko och en bandyboll far runt skivan" loading="lazy"><div><h3>För alla sporter på is</h3><p>Ishockeyn är längst kommen: matchtyper följer med, och mål och utvisningar kan hämtas från OVR. För bandy, konståkning och skridskodisco gör ni egna spår i dag. Färdiga matchtyper för bandy och konståkning är planerade.</p></div></div>
+</section>
+
+<section id="sporter">
+<div class="row" style="margin:0"><img class="shot" src="/img/sv/splash.webp" alt="Startbilden: en puck, en skridsko och en bandyboll far runt skivan" loading="lazy"><div><h2>Samma låda, olika kvällar</h2><p>Ni gör knapparna som er kväll behöver och sparar dem till nästa gång. Se hur det kan vara på <a href="#ishockey">en hockeymatch</a> och på <a href="#wrestling">en wrestlingshow</a>. Bandy, konståkning och andra hallsporter är planerade.</p></div></div>
+</section>
+
+<section id="ishockey">
+<h2>Ishockey</h2>
+<p class="sub">Det blir mål. Du trycker en gång, och hemmalagets låt fyller hallen innan spelarna har hunnit krama om varandra.</p>
+<div class="row">{% include shot.html f="game-sheet" alt="En hockeymatch: genvägar för mål, utvisning och powerplay, och matchprotokollet under" %}<div><h3>Matchprotokollet framför dig</h3><p>Mål, utvisningar och laguppställningar kommer från OVR, förbundets matchtjänst. Klicka på en rad när speakern har läst upp den, så syns det vad som är kvar.</p></div></div>
+<ul class="f">
+<li><b>Mållåtar</b>En för hemmalaget, en för bortalaget, och en egen för varje spelare om ni vill.</li>
+<li><b>Utvisning och powerplay</b>Varsin knapp, och nästa tryck spelar nästa låt.</li>
+<li><b>Vid varje avblåsning</b>Pausmusiken går vidare från låt till låt tills du stoppar den.</li>
+<li><b>Speakern</b>Ett tryck sänker musiken, ett till höjer den igen.</li>
+<li><b>Inget glöms</b>Nedräkning till intåget, och ett larm när det är en minut kvar av perioden.</li>
+<li><b>Efter matchen</b>Listan över allt som spelades är klar, till STIM och SAMI.</li>
+</ul>
+</section>
+
+<section id="wrestling">
+<h2>Wrestling</h2>
+<p class="sub">Ljuset går ner och publiken väntar. Du trycker, och entrémusiken slår till på första taktslaget.</p>
+<div class="row">{% include shot.html f="wrestling" alt="En wrestlingshow: en knapp för varje wrestler, kvällens program, pausmusik, gonggong och jubel. Sister Static har just brutit in" %}<div><h3>En knapp för varje wrestler</h3><p>Namnet och omslaget syns på knappen, så du träffar rätt i mörkret. Här har Sister Static just brutit in i en annan entré.</p></div></div>
+<ul class="f">
+<li><b>Entrén</b>Musiken börjar precis där du har valt: första taktslaget, refrängen eller skriket.</li>
+<li><b>Avbrottet</b>Någon stormar in. Ett tryck, och den nya låten tar över direkt.</li>
+<li><b>Först en smäll</b>Lägg krossat glas eller en klocka före låten, så spelas de som en, på samma tryck.</li>
+<li><b>Gonggongen och publiken</b>Effekterna hörs ovanpå musiken.</li>
+<li><b>Kvällens program</b>Lägg entréerna i matchernas ordning. Nästa tryck spelar nästa entré.</li>
+<li><b>Vinnaren</b>Tryck på vinnarens knapp igen. Ringannonsören får musiken sänkt med ett tryck.</li>
+</ul>
+<div class="pic2">{% include shot.html f="wrestling-deck" alt="Knapparna på ett Stream Deck med samma wrestlers, gonggongen och jublet" %}</div>
+<p class="sub" style="margin:18px 0 0">Allt går på en bärbar dator vid ringen. Koppla in ett Stream Deck, eller använd telefonen som fjärrkontroll.</p>
+<p class="soon"><b>Kommer senare:</b> en färdig uppsättning för wrestling. I dag gör ni knapparna själva, och <a href="/manual/matchtyper/#en-wrestlingshow">manualen visar hur</a>.</p>
 </section>
 
 <section id="matchen">
@@ -36,7 +70,6 @@ other: /en/
 <li><b>Lika starka låtar</b>Låtarna mäts och spelas lika starkt, så ingen mållåt skriker högre än resten.</li>
 <li><b>Lyssna först</b>Hör nästa låt i hörlurarna innan arenan gör det.</li>
 </ul>
-<div class="row" style="margin:56px 0 0">{% include shot.html f="game-sheet" alt="Matchprotokollet under genvägarna: mål, utvisningar och timeout från OVR" %}<div><h3>Matchprotokollet</h3><p>För ishockey kommer mål, utvisningar och laguppställningar från OVR. Klicka på en rad när speakern har läst upp den, så syns det vad som är kvar.</p></div></div>
 <div class="duo">{% include shot.html f="deck" alt="Knapparna på ett Stream Deck: genvägarna, Stoppa musiken, Speaker och tiden som är kvar" %}{% include shot.html f="phone" alt="OV DJ Web på en telefon" %}</div>
 <p class="sub">Spela på det som passar er: ett Stream Deck, en DJ-kontroll, ett jogghjul, en surfplatta eller telefonen i handen.</p>
 </section>

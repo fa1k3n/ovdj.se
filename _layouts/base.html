@@ -15,7 +15,7 @@
 <nav>{% for n in ui.nav %}<a class="wide" href="{{ n.u }}">{{ n.t }}</a>{% endfor %}<a href="{{ ui.manual }}">{{ ui.man }}</a><a href="{{ page.other }}" lang="{{ ol }}" hreflang="{{ ol }}">{{ ui.other }}</a></nav></header>
 {{ content }}
 <footer>
-<p><b>On Venue DJ</b> · {{ ui.made }}</p>
+{% include give.html %}<p><b>On Venue DJ</b> · {{ ui.made }}</p>
 <p>{{ ui.share }}</p>
 <p>{{ ui.free }}</p>
 </footer>

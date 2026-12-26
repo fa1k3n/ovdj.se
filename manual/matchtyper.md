@@ -31,6 +31,20 @@ Stoppa musiken först.
 
 Matchtyperna som följer med i dag är för ishockey. För bandy, konståkning eller skridskodisco gör du egna spår och sparar dem som en matchtyp. Matchtyper för bandy och konståkning är planerade.
 
+### En wrestlingshow
+
+1. Gör ett spår för varje wrestler i **Låtlista** och lägg entrémusiken där. Lägg in låten flera gånger om den ska spelas igen när wrestlern vinner.
+2. I **Media** drar du den gula kanten dit musiken ska slå till.
+3. Gör ett spår med alla entréer i programmets ordning, om du vill trycka på samma knapp hela kvällen.
+4. Gör gonggongen och jublet med **+ Ny ljudeffekt**, så hörs de ovanpå musiken.
+5. Lägg pausmusiken i ett eget spår som spelar vidare och börjar om.
+6. Prova en avbrytning: starta en entré och tryck på en annan. Den nya tar över direkt.
+7. Spara allt som en matchtyp till nästa show.
+
+Remsan med ställningen är för matcher. Låt den vara.
+
+### Perioder
+
 Under **Matchformat** väljer du hur många perioder det är och hur långa de är. **+ Eget…** gör ett nytt, till exempel 2 × 45 minuter.
 
 ## Gör Match till din egen

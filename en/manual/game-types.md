@@ -31,6 +31,20 @@ Stop the music first.
 
 The game types that come with the program today are for hockey. For bandy, figure skating or a skating disco, make lanes of your own and save them as a game type. Game types for bandy and figure skating are planned.
 
+### A wrestling show
+
+1. Make a lane for each wrestler in the **Set list** and put the entrance music there. Add the song more than once if it is to play again when the wrestler wins.
+2. In **Media**, drag the yellow edge to where the music is to hit.
+3. Make one lane with all the entrances in the order of the card, if you want to press the same button all evening.
+4. Make the bell and the cheer with **+ Add a sound effect**, so that they sound on top of the music.
+5. Put the intermission music in a lane of its own that plays on and starts over.
+6. Try an interruption: start one entrance and press another. The new one takes over at once.
+7. Save it all as a game type for the next show.
+
+The strip with the score is for games. Leave it alone.
+
+### Periods
+
 Under **Game format** you choose how many periods there are and how long they last. **+ Own…** makes a new one, for example 2 × 45 minutes.
 
 ## Make In-game your own
