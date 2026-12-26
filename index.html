@@ -15,17 +15,17 @@ other: /en/
 </div>
 
 <section id="vad">
-<h2>En låda i arenan, skärmar där ni behöver dem</h2>
+<h2>En dator spelar, skärmar där ni behöver dem</h2>
 <p class="sub">Motorn går på en dator som är kopplad till ljudanläggningen. Flera skärmar kan styra den samtidigt, och om en av dem försvinner spelar musiken vidare.</p>
 <div class="three">
-<div class="card"><span class="tag">I lådan</span><h3>OV DJ Engine</h3><p>Spelar musiken, håller ordning på låtarna och vet hur matchen står. På Fedora Linux, Windows eller en Raspberry Pi.</p></div>
+<div class="card"><span class="tag">Spelar musiken</span><h3>OV DJ Engine</h3><p>Spelar låtarna i högtalarna, håller ordning på dem och vet hur matchen står. På Fedora Linux, Windows eller en Raspberry Pi.</p></div>
 <div class="card"><span class="tag">På datorn</span><h3>OV DJ Desktop</h3><p>Där du förbereder musiken och spelar matchen. Det styr också Stream Deck och DJ-kontroller.</p></div>
 <div class="card"><span class="tag">I webbläsaren</span><h3>OV DJ Web</h3><p>Genvägarna och matchprotokollet på en telefon eller surfplatta. Inget att installera.</p></div>
 </div>
 </section>
 
 <section id="sporter">
-<div class="row" style="margin:0"><img class="shot" src="/img/sv/splash.webp" alt="Startbilden: en puck, en skridsko och en bandyboll far runt skivan" loading="lazy"><div><h2>Samma låda, olika kvällar</h2><p>Ni gör knapparna som er kväll behöver och sparar dem till nästa gång. Se hur det kan vara på <a href="#ishockey">en hockeymatch</a> och på <a href="#wrestling">en wrestlingshow</a>. Bandy, konståkning och andra hallsporter är planerade.</p></div></div>
+<div class="row" style="margin:0"><img class="shot" src="/img/sv/splash.webp" alt="Startbilden: en puck, en skridsko och en bandyboll far runt skivan" loading="lazy"><div><h2>Samma program, olika kvällar</h2><p>Ni gör knapparna som er kväll behöver och sparar dem till nästa gång. Se hur det kan vara på <a href="#ishockey">en hockeymatch</a>, <a href="#wrestling">en wrestlingshow</a>, <a href="#handboll">en handbollsmatch</a> och <a href="#basket">en basketmatch</a>. Bandy, konståkning och fler hallsporter är planerade.</p></div></div>
 </section>
 
 <section id="ishockey">
@@ -57,6 +57,36 @@ other: /en/
 <div class="pic2">{% include shot.html f="wrestling-deck" alt="Knapparna på ett Stream Deck med samma wrestlers, gonggongen och jublet" %}</div>
 <p class="sub" style="margin:18px 0 0">Allt går på en bärbar dator vid ringen. Koppla in ett Stream Deck, eller använd telefonen som fjärrkontroll.</p>
 <p class="soon"><b>Kommer senare:</b> en färdig uppsättning för wrestling. I dag gör ni knapparna själva, och <a href="/manual/matchtyper/#en-wrestlingshow">manualen visar hur</a>.</p>
+</section>
+
+<section id="handboll">
+<h2>Handboll</h2>
+<p class="sub">Femtio mål på en timme, och spelet är igång igen direkt. Musiken måste vara lika snabb som du.</p>
+<div class="row">{% include shot.html f="handball" alt="En handbollsmatch: knappar för hemmamål, bortamål, 7-meter, utvisning, timeout, halvtid, tuta och jubel" %}<div><h3>Ett tryck för varje mål</h3><p>Välj de tolv bästa sekunderna av låten. Den slutar av sig själv, och nästa mål spelar nästa låt.</p></div></div>
+<ul class="f">
+<li><b>Mållåtar</b>En för varje lag, och en egen för varje spelare om ni vill: skriv numret när målet är gjort.</li>
+<li><b>7-meter och utvisning</b>Varsin knapp. Bygg upp spänningen, och tysta med ett tryck före kastet.</li>
+<li><b>Timeout</b>Välj en minut av en låt, så är musiken slut när timeouten är det.</li>
+<li><b>Halvtid</b>Pausmusiken går vidare från låt till låt, utan att du behöver stå kvar.</li>
+<li><b>Speakern</b>Ett tryck sänker musiken när målskytten ropas upp.</li>
+<li><b>Sista minuten</b>Starta klockan för hand, så säger OV DJ till när en minut av halvleken är kvar.</li>
+</ul>
+<p class="soon"><b>Kommer senare:</b> en färdig uppsättning för handboll. I dag gör ni knapparna själva, och <a href="/manual/matchtyper/#handboll-och-basket">manualen visar hur</a>.</p>
+</section>
+
+<section id="basket">
+<h2>Basket</h2>
+<p class="sub">Trean sitter, och ljudet kommer innan bollen har studsat klart.</p>
+<div class="row">{% include shot.html f="basketball" alt="En basketmatch: knappar för startfemman, straffkast, timeout, pauser, korg, trepoängare och sista sekunderna" %}<div><h3>Korta ljud, många gånger</h3><p>Korgen och trepoängaren är korta ljud som hörs ovanpå musiken. De spelar klart av sig själva och är genast redo igen.</p></div></div>
+<ul class="f">
+<li><b>Startfemman</b>Lägg fem korta låtar i ordning. När en är slut tar nästa tryck in nästa spelare.</li>
+<li><b>Straffkast</b>En egen knapp, och ett tryck till för tyst i hallen.</li>
+<li><b>Timeout</b>Musiken börjar när domaren blåser, och är lika lång som timeouten.</li>
+<li><b>Pauserna</b>En knapp för periodpausen och en för halvtid.</li>
+<li><b>De sista sekunderna</b>Trumvirveln ligger på en knapp. Du ser skottklockan och trycker.</li>
+<li><b>Speakern</b>Ett tryck sänker musiken, ett till höjer den igen.</li>
+</ul>
+<p class="soon"><b>Kommer senare:</b> en färdig uppsättning för basket. I dag gör ni knapparna själva, och <a href="/manual/matchtyper/#handboll-och-basket">manualen visar hur</a>. OV DJ läser inte skottklockan, och matchklockan i appen klarar högst tre perioder i dag.</p>
 </section>
 
 <section id="matchen">

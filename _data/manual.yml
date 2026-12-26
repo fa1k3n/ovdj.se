@@ -13,8 +13,8 @@
   en: {slug: automation, title: Automation & Alerts}
 - sv: {slug: stream-deck, title: Stream Deck och andra kontroller}
   en: {slug: stream-deck, title: Stream Deck and other controllers}
-- sv: {slug: lada-och-telefoner, title: Lådan och telefonerna}
-  en: {slug: box-and-phones, title: The box and the phones}
+- sv: {slug: telefoner, title: Telefoner och fler datorer}
+  en: {slug: phones, title: Phones and other computers}
 - sv: {slug: spotify, title: Spotify och dess regler}
   en: {slug: spotify, title: Spotify and its rules}
 - sv: {slug: musikrapport, title: Musikrapporten}

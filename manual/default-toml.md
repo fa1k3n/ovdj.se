@@ -3,7 +3,7 @@ title: Inställningsfilen, default.toml
 description: "Arenans inställningsfil: musikmappen, högtalarna, hörlurarna och vem som kommer in."
 other: /en/manual/default-toml/
 ---
-Det som hör till arenan står i en enda textfil på lådan: var låtarna finns, vilka högtalare som används och vem som kommer in. Utan den spelar motorn mappen `Music` i din hemmapp på datorns egen ljudutgång, och släpper bara in den datorn.
+Det som hör till arenan står i en enda textfil på datorn som spelar: var låtarna finns, vilka högtalare som används och vem som kommer in. Utan den spelar motorn mappen `Music` i din hemmapp på datorns egen ljudutgång, och släpper bara in den datorn.
 
 | | Filen |
 |---|---|
@@ -44,7 +44,7 @@ Skriv alltid `media`: med en inställningsfil letar motorn inte efter någon mus
 
 ## Välj högtalarna
 
-Det här listar lådans ljudutgångar:
+Det här listar datorns ljudutgångar:
 
 ```
 ovdj-engine --list-outputs
@@ -72,7 +72,7 @@ De behöver en utgång som ingen kanal har:
 outputs = [{ name = "HÖRLURARNA" }]
 ```
 
-Sitter du vid en annan dator än lådan skriver du `{ network = "desks" }` i stället. Slå sedan på **På den här datorn** i **Ställ in › Ljud** där.
+Sitter du vid en annan dator än den som spelar skriver du `{ network = "desks" }` i stället. Slå sedan på **På den här datorn** i **Ställ in › Ljud** där.
 
 ## Mer
 

@@ -29,4 +29,4 @@ På en träning eller en fest som inte ska rapporteras slår du på **Privat**. 
 
 ## Vem som får se den
 
-Bara OV DJ Desktop på lådan, tills du släpper in en annan ihopparad dator under **Vem som får se det här**.
+Bara OV DJ Desktop på datorn som spelar, tills du släpper in en annan ihopparad dator under **Vem som får se det här**.

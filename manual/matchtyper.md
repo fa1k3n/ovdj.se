@@ -43,9 +43,19 @@ Matchtyperna som följer med i dag är för ishockey. För bandy, konståkning e
 
 Remsan med ställningen är för matcher. Låt den vara.
 
+### Handboll och basket
+
+1. Gör ett spår för varje sak som händer: mål, 7-meter och timeout, eller startfemman, straffkast och periodpaus.
+2. Välj i **Media** bara den del av låten som hinner spelas innan spelet går vidare, till exempel tolv sekunder.
+3. Gör tutan, jublet, korgen och trepoängaren med **+ Ny ljudeffekt**, så hörs de ovanpå musiken.
+4. Välj en del på en minut till timeouten. Då är musiken slut när den är det.
+5. Handboll: gör matchformatet 2 × 30 minuter, se nedan. Startar du klockan för hand kan **En minut kvar av en period** säga till.
+6. Basket: matchformatet har högst tre perioder i dag. Använd OV DJ till musiken och hallens egen tavla till klockan.
+7. Spara allt som en matchtyp.
+
 ### Perioder
 
-Under **Matchformat** väljer du hur många perioder det är och hur långa de är. **+ Eget…** gör ett nytt, till exempel 2 × 45 minuter.
+Under **Matchformat** väljer du hur många perioder det är och hur långa de är. **+ Eget…** gör ett nytt, till exempel 2 × 45 minuter. Tre perioder är det högsta.
 
 ## Gör Match till din egen
 

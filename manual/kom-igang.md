@@ -5,7 +5,7 @@ other: /en/manual/getting-started/
 ---
 ## Det här behövs
 
-- En dator som spelar, med Fedora Linux eller Windows 10 eller 11. En Raspberry Pi 4 går också: se [Lådan och telefonerna](/manual/lada-och-telefoner/).
+- En dator som spelar, med Fedora Linux eller Windows 10 eller 11. En Raspberry Pi 4 går också: se [En liten spelare att ta med](/manual/telefoner/#en-liten-spelare-att-ta-med).
 - En kabel från den till arenans ljudanläggning. Ett USB-ljudkort låter bättre än de flesta hörlursuttag.
 - Egna låtar som filer. MP3, FLAC, WAV, Ogg, Opus och M4A går att spela.
 - De licenser arenan behöver för att spela musik offentligt, från STIM och SAMI.

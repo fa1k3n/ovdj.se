@@ -32,12 +32,12 @@ An alert is a bar on every screen with a few words, often with a countdown. Pres
 
 ## Write a script of your own
 
-A script is a small text file in the language [Lua](https://www.lua.org). Save it in this folder on the box, and it shows under **+ Add** within some seconds:
+A script is a small text file in the language [Lua](https://www.lua.org). Save it in this folder on the computer that plays, and it shows under **+ Add** within some seconds:
 
 - Fedora: `~/.config/ovdj/scripts`
 - Windows: the page **Automation & Alerts** shows the folder under the scripts
 
-If something is wrong with the file, the list says what in red. Scripts are changed only on the box, never from a screen.
+If something is wrong with the file, the list says what in red. Scripts are changed only on that computer, never from another screen.
 
 This one plays a lane, for example the crowd, a few seconds after a goal:
 

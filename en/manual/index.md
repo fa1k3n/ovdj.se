@@ -13,8 +13,8 @@ OV DJ plays the music at your games. This manual is for two people, who are ofte
 
 | Word | What it is |
 |---|---|
-| **OV DJ Engine** | The program that plays the music. It runs on **the box**: the computer that is connected to the arena's loudspeakers. |
-| **OV DJ Desktop** | The app you press, on a computer. It can be the same computer as the box. |
+| **OV DJ Engine** | The program that plays the music. It runs on the computer that is connected to the loudspeakers. |
+| **OV DJ Desktop** | The app you press, on a computer. It can be the same computer that plays. |
 | **OV DJ Web** | The same in a browser, on a phone or a tablet. |
 | **Lane** | A list of songs for one thing that happens in a game, such as a home goal. |
 | **Shortcut** | The big button in **In-game** that plays a lane. |

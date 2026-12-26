@@ -3,7 +3,7 @@ title: The setup file, default.toml
 description: "The venue's setup file: the music folder, the loudspeakers, the headphones and who gets in."
 other: /manual/default-toml/
 ---
-What belongs to the venue is in one text file on the box: where the songs are, which loudspeakers to use, and who gets in. Without it the engine plays the folder `Music` in your home folder to the computer's own sound output, and lets only that computer in.
+What belongs to the venue is in one text file on the computer that plays: where the songs are, which loudspeakers to use, and who gets in. Without it the engine plays the folder `Music` in your home folder to the computer's own sound output, and lets only that computer in.
 
 | | The file |
 |---|---|
@@ -44,7 +44,7 @@ Always write `media`: with a setup file, the engine does not look for a music fo
 
 ## Choose the loudspeakers
 
-This lists the sound outputs of the box:
+This lists the computer's sound outputs:
 
 ```
 ovdj-engine --list-outputs
@@ -72,7 +72,7 @@ They need an output that no channel has:
 outputs = [{ name = "THE-HEADPHONES" }]
 ```
 
-If you sit at another computer than the box, write `{ network = "desks" }` instead. Then switch on **On this computer** in **Setup › Sound** there.
+If you sit at another computer than the one that plays, write `{ network = "desks" }` instead. Then switch on **On this computer** in **Setup › Sound** there.
 
 ## More
 
