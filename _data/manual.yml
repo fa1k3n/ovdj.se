@@ -1,0 +1,25 @@
+# The pages of the manual, in order. The file is manual/<sv.slug>.md and en/manual/<en.slug>.md.
+- sv: {slug: kom-igang, title: Kom igång}
+  en: {slug: getting-started, title: Getting started}
+- sv: {slug: matchdag, title: En matchdag}
+  en: {slug: game-day, title: A game day}
+- sv: {slug: musiken, title: Förbered musiken}
+  en: {slug: music, title: Prepare the music}
+- sv: {slug: matchtyper, title: "Matchtyper, sessioner och genvägar"}
+  en: {slug: game-types, title: "Game types, sessions and shortcuts"}
+- sv: {slug: mixer, title: Mixer och hörlurar}
+  en: {slug: mixer, title: Mixer and headphones}
+- sv: {slug: automation, title: Automation & larm}
+  en: {slug: automation, title: Automation & Alerts}
+- sv: {slug: stream-deck, title: Stream Deck och andra kontroller}
+  en: {slug: stream-deck, title: Stream Deck and other controllers}
+- sv: {slug: lada-och-telefoner, title: Lådan och telefonerna}
+  en: {slug: box-and-phones, title: The box and the phones}
+- sv: {slug: spotify, title: Spotify och dess regler}
+  en: {slug: spotify, title: Spotify and its rules}
+- sv: {slug: musikrapport, title: Musikrapporten}
+  en: {slug: music-report, title: The music report}
+- sv: {slug: default-toml, title: "Inställningsfilen, default.toml"}
+  en: {slug: default-toml, title: "The setup file, default.toml"}
+- sv: {slug: felsokning, title: Felsökning}
+  en: {slug: troubleshooting, title: Troubleshooting}

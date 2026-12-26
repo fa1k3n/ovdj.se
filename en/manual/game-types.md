@@ -1,0 +1,44 @@
+---
+title: Game types, sessions and shortcuts
+description: Save your setup, start a new game, and make In-game your own.
+other: /manual/matchtyper/
+---
+{% include shot.html f="sessions" alt="Sessions: the game now, the saved sessions and the game types" %}
+
+## Which one do I want?
+
+- A **game type** is how a game begins: lanes, songs, shortcuts, automations and the Stream Deck's keys. Make one for each kind of evening, such as senior games, youth games or figure skating.
+- A **session** is one game: the same things, and also the teams, the score and which songs have been played.
+
+Both are in **Sessions**.
+
+## A new game
+
+- **New game** in the Set list, pressed twice, begins again with the same songs: nothing is played and the score is 0–0.
+- **New game** on a saved session loads it and begins from the start.
+- **Continue** loads a session just as it was saved.
+
+Stop the music first.
+
+## Save
+
+- Write a name under **Save as** to save the session. The bottom line says "unsaved changes" until you save again.
+- **Save this setup as one…** makes a game type of what you have now. It becomes a file in `Documents/OV DJ`, which you can copy to another computer or give to another club.
+
+**Start from it** shows first what comes, what goes and which songs are missing. Nothing changes until you say yes. The game types that come with the program cannot be changed: save your own under another name.
+
+## Other sports than hockey
+
+The game types that come with the program today are for hockey. For bandy, figure skating or a skating disco, make lanes of your own and save them as a game type. Game types for bandy and figure skating are planned.
+
+Under **Game format** you choose how many periods there are and how long they last. **+ Own…** makes a new one, for example 2 × 45 minutes.
+
+## Make In-game your own
+
+1. Press **Edit** at the top of **In-game**. Now nothing plays when you click.
+2. Drag the buttons to where you want them. **S**, **M** and **L** change their size.
+3. **Add shortcut** makes a new one. Choose what it does: play a lane, run an automation, or Announce. It can do several things at once.
+4. Right-click a shortcut to change it or to take it away. Its lane and songs stay.
+5. Press **Done**, or **Cancel** to leave all as it was.
+
+**Stop now** always stays. **As it came** puts everything back as from the start.

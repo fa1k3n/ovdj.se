@@ -1,0 +1,24 @@
+{% assign ui = site.data.ui[page.lang] %}{% if page.lang == 'sv' %}{% assign ol = 'en' %}{% else %}{% assign ol = 'sv' %}{% endif %}<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }}{% if page.layout == 'manual' %} – OV DJ{% endif %}</title>
+{% if page.description %}<meta name="description" content="{{ page.description | escape }}">
+{% endif %}<link rel="icon" href="/img/ovdj.svg">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="alternate" hreflang="{{ ol }}" href="{{ site.url }}{{ page.other }}">
+</head>
+<body>
+<div class="wrap">
+<header><a class="home" href="{{ ui.home }}"><img src="/img/ovdj.svg" alt=""><b>On Venue DJ</b></a>
+<nav>{% for n in ui.nav %}<a class="wide" href="{{ n.u }}">{{ n.t }}</a>{% endfor %}<a href="{{ ui.manual }}">{{ ui.man }}</a><a href="{{ page.other }}" lang="{{ ol }}" hreflang="{{ ol }}">{{ ui.other }}</a></nav></header>
+{{ content }}
+<footer>
+<p><b>On Venue DJ</b> · {{ ui.made }}</p>
+<p>{{ ui.share }}</p>
+<p>{{ ui.free }}</p>
+</footer>
+</div>
+</body>
+</html>

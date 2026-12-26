@@ -1,0 +1,60 @@
+---
+title: On Venue DJ – the music at the ice arena
+description: OV DJ plays the music at games and events on ice, from a box in the arena. Control it from a computer, a phone or a Stream Deck. Free software.
+lang: en
+permalink: /en/
+other: /
+---
+<div class="hero">
+<div>
+<h1>The right music at the right moment. <em>For the ice arena.</em></h1>
+<p class="lead">On Venue DJ (OV DJ) plays the music in the arena: the goal song, the break music and the entrance, at one press. A box is connected to the loudspeakers, and you control it from a computer, a tablet, a phone or a Stream Deck.</p>
+<a class="btn" href="#start">Get started</a><a class="btn ghost" href="/en/manual/">The manual</a>
+</div>
+{% include shot.html f="in-game" alt="OV DJ Desktop during a game: shortcuts with covers, the song that plays and Announce" %}
+</div>
+
+<section id="what">
+<h2>A box in the arena, screens where you need them</h2>
+<p class="sub">The engine runs on a computer that is connected to the sound system. Several screens can control it at once, and if one of them goes away, the music plays on.</p>
+<div class="three">
+<div class="card"><span class="tag">In the box</span><h3>OV DJ Engine</h3><p>Plays the music, keeps the songs in order and knows the score. On Fedora Linux, Windows or a Raspberry Pi.</p></div>
+<div class="card"><span class="tag">On the computer</span><h3>OV DJ Desktop</h3><p>Where you prepare the music and play the game. It also drives the Stream Deck and DJ controllers.</p></div>
+<div class="card"><span class="tag">In the browser</span><h3>OV DJ Web</h3><p>The shortcuts and the game sheet on a phone or a tablet. Nothing to install.</p></div>
+</div>
+<div class="row" style="margin:56px 0 0"><img class="shot" src="/img/en/splash.webp" alt="The splash: a puck, a skate and a bandy ball go round the record" loading="lazy"><div><h3>For every sport on ice</h3><p>Hockey has come the furthest: game types come with the program, and goals and penalties can come from OVR, the Swedish league's game service. For bandy, figure skating and skating discos you make lanes of your own today. Ready game types for bandy and figure skating are planned.</p></div></div>
+</section>
+
+<section id="game">
+<h2>During the game</h2>
+<p class="sub">Each thing that happens has a big button. You decide which ones, and where they are.</p>
+<ul class="f">
+<li><b>The goal song takes over</b>The break music goes silent and comes back where it was.</li>
+<li><b>Smooth transitions</b>Hand over from the goal song to the break music with a crossfade, or on the beat.</li>
+<li><b>Announce</b>The music goes down while the announcer speaks. With a microphone, the arena hears the voice.</li>
+<li><b>Sound effects</b>The horn and the crowd sound on top of the music.</li>
+<li><b>Equally loud songs</b>The songs are measured and played as loud as each other, so no goal song screams above the rest.</li>
+<li><b>Listen first</b>Hear the next song in the headphones before the arena does.</li>
+</ul>
+<div class="row" style="margin:56px 0 0">{% include shot.html f="game-sheet" alt="The game sheet under the shortcuts: goals, penalties and a timeout from OVR" %}<div><h3>The game sheet</h3><p>For hockey in Sweden, goals, penalties and line-ups come from OVR. Click a line when the announcer has read it out, and you see what is left.</p></div></div>
+<div class="duo">{% include shot.html f="deck" alt="The keys of a Stream Deck: the shortcuts, Stop music, Announce and the time left" %}{% include shot.html f="phone" alt="OV DJ Web on a phone" %}</div>
+<p class="sub">Play on what suits you: a Stream Deck, a DJ controller, a jog wheel, a tablet or the phone in your hand.</p>
+</section>
+
+<section id="music">
+<h2>Prepare in peace and quiet</h2>
+<div class="row">{% include shot.html f="set-list" alt="The Set list: each row is a lane, each cover one press" %}<div><h3>The Set list</h3><p>Each row is a lane and each cover is one press. Drag songs in, change their order, and make mixes in the timeline with scissors and crossfades.</p></div></div>
+<div class="row r">{% include shot.html f="media" alt="Media: the songs, the lanes and one song with its waveform" %}<div><h3>Media</h3><p>Find a song in the music folder, and choose which part plays and how loud. Then drag it onto a lane.</p></div></div>
+<div class="row">{% include shot.html f="mixer" alt="The Mixer with a fader for the music, one for the effects and Master" %}<div><h3>The Mixer</h3><p>A fader for the music, one for the effects and one for everything. Mute a bus, or listen to it in the headphones.</p></div></div>
+<div class="row r">{% include shot.html f="automation" alt="Automation and alerts: a list of what happens by itself" %}<div><h3>Automation &amp; Alerts</h3><p>The goal song when OVR reports the goal, a song for each player, a countdown to the entrance, and an alert when one minute is left. Or write a script of your own.</p></div></div>
+<div class="row">{% include shot.html f="setup-admin" alt="The music report: the games and the songs that were played" %}<div><h3>The music report</h3><p>Everything the arena hears is written down. Save it as a spreadsheet for the report to STIM and SAMI, or show a sponsor how often the jingle was heard.</p></div></div>
+<p class="note">The arena needs its own music, and its own licences to play it in public (STIM and SAMI in Sweden). OV DJ plays files you have. Spotify is only for private listening, for example when you plan at home: <a href="/en/manual/spotify/">the rules</a>.</p>
+</section>
+
+<section id="start">
+<h2>Get started</h2>
+<p class="sub">Get <a href="https://github.com/fa1k3n/ovdj/releases/tag/nightly">the newest version</a> for Fedora Linux, Windows or Raspberry Pi. On Fedora:</p>
+<pre><code>sudo dnf install ./ovdj-*.fc45.x86_64.rpm
+systemctl --user enable --now ovdj-engine</code></pre>
+<p class="sub">OV DJ is still being built, so try it well before a game. A tour shows you round the first time, and <a href="/en/manual/getting-started/">the manual</a> takes you on. The source is on <a href="https://github.com/fa1k3n/ovdj">GitHub</a>. It is free software: use it, change it and pass it on.</p>
+</section>

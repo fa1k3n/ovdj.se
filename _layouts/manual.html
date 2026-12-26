@@ -1,0 +1,12 @@
+---
+layout: base
+---
+{% assign ui = site.data.ui[page.lang] %}<div class="man">
+<details class="toc" open><summary>{{ ui.contents }}</summary>
+<ol>{% for c in site.data.manual %}{% assign m = c[page.lang] %}{% capture u %}{{ ui.manual }}{{ m.slug }}/{% endcapture %}<li><a href="{{ u }}"{% if u == page.url %} aria-current="page"{% endif %}>{{ m.title | escape }}</a></li>{% endfor %}</ol></details>
+<main>
+<h1>{{ page.title | escape }}</h1>
+{{ content }}
+<p class="turn">{% for c in site.data.manual %}{% assign m = c[page.lang] %}{% capture u %}{{ ui.manual }}{{ m.slug }}/{% endcapture %}{% if u == page.url %}{% assign i = forloop.index0 %}{% if i > 0 %}{% assign p = i | minus: 1 %}{% assign q = site.data.manual[p][page.lang] %}<a href="{{ ui.manual }}{{ q.slug }}/">← {{ q.title | escape }}</a>{% endif %}{% assign n = i | plus: 1 %}{% if site.data.manual[n] %}{% assign q = site.data.manual[n][page.lang] %}<a class="n" href="{{ ui.manual }}{{ q.slug }}/">{{ q.title | escape }} →</a>{% endif %}{% endif %}{% endfor %}</p>
+</main>
+</div>
