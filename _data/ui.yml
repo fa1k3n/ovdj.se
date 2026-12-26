@@ -13,7 +13,7 @@ sv:
   give:
     t: "Gillar du OV DJ? Ge en gåva till UNICEF"
     p: "OV DJ kostar inget. Vill du ge något ändå, ge det till barnen. Pengarna går direkt till UNICEF Sverige, aldrig genom oss."
-    b: Ge på unicef.se
+    b: Ge i OV DJ:s insamling
     app: Öppna Swish
     num: "Swish 902 00 17, UNICEF Sverige"
     alt: "QR-kod för Swish till 902 00 17, UNICEF Sverige"
@@ -35,7 +35,7 @@ en:
   give:
     t: "Like OV DJ? Give a gift to UNICEF"
     p: "OV DJ costs nothing. If you want to give something anyway, give it to the children. The money goes straight to UNICEF Sweden, never through us."
-    b: Give at unicef.se
+    b: Give to the OV DJ fundraiser
     app: Open Swish
     num: "Swish 902 00 17, UNICEF Sweden (Swedish accounts)"
     alt: "QR code for Swish to 902 00 17, UNICEF Sweden"
