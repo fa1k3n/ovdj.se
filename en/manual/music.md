@@ -66,7 +66,7 @@ Press **Timeline** to see the songs by the second. Here you make a **mix**: seve
 
 ## Equally loud songs
 
-Switch on **Equally loud songs** in **Setup › Sound**. The engine measures your files and plays them about as loud as each other. −18 LUFS suits most songs: turn up the amplifier instead of the number.
+Switch on **Equally loud songs** in **Setup › Sound**. OV DJ Engine measures your files and plays them about as loud as each other. −18 LUFS suits most songs: turn up the amplifier instead of the number.
 
 ## Plan at home
 

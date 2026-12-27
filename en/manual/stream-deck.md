@@ -44,4 +44,4 @@ Switch it on in **Setup › ShuttlePRO**. The inner wheel steps through the song
 
 ## Bitfocus Companion
 
-If you already use Companion, it can press the shortcuts without OV DJ Desktop. See [the engine's README](https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md#bitfocus-companion-sd-16).
+If you already use Companion, it can press the shortcuts without OV DJ Desktop. See [the README of OV DJ Engine](https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md#bitfocus-companion-sd-16).

@@ -66,7 +66,7 @@ Tryck på **Tidslinje** för att se låtarna sekund för sekund. Här gör du en
 
 ## Lika starka låtar
 
-Slå på **Lika starka låtar** i **Ställ in › Ljud**. Motorn mäter dina filer och spelar dem ungefär lika starkt. −18 LUFS passar de flesta låtar: höj förstärkaren i stället för siffran.
+Slå på **Lika starka låtar** i **Ställ in › Ljud**. OV DJ Engine mäter dina filer och spelar dem ungefär lika starkt. −18 LUFS passar de flesta låtar: höj förstärkaren i stället för siffran.
 
 ## Planera hemma
 

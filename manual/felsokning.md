@@ -9,7 +9,7 @@ other: /en/manual/troubleshooting/
 |---|---|
 | Inget ljud | Är det en **blå ram** runt skärmen? Tryck på hörlursknappen. Är det en **röd prick** vid Mixer? Något är tystat. Är förstärkaren på? |
 | "Ljudet försvann på …" | Sätt tillbaka ljudkortets kabel, eller tryck på **Byt till reserven**. |
-| **Ingen kontakt** | Musiken fortsätter. Använd en annan skärm, eller gå till datorn som spelar. Appen ansluter igen av sig själv. |
+| **Ingen kontakt** | Musiken fortsätter. Använd en annan skärm, eller gå till datorn med OV DJ Engine. Appen ansluter igen av sig själv. |
 | "Kom inte fram · tryck igen" | Trycket kom inte fram. Tryck igen. Det spelas aldrig för sent av sig självt. |
 | Fel låt | **Stoppa nu**, och sedan rätt genväg. |
 | **SAKNAS** | Filen är borta från musikmappen. Tryck på en annan genväg. |
@@ -19,15 +19,15 @@ Efter en omstart av datorn finns låtarna, genvägarna och ställningen kvar. In
 
 ## Före matchen
 
-**Appen hittar inte motorn.** Är motorn igång? På Fedora: `systemctl --user status ovdj-engine`. På Windows: finns ikonen vid klockan? Är adressen rätt i **Ställ in › Server**?
+**Appen hittar inte OV DJ Engine.** Är Engine igång? På Fedora: `systemctl --user status ovdj-engine`. På Windows: finns ikonen vid klockan? Är adressen rätt i **Ställ in › Server**?
 
-**Motorn startar inte.** Oftast är ett ord i `default.toml` fel. Loggen säger vilken rad:
+**OV DJ Engine startar inte.** Oftast är ett ord i `default.toml` fel. Loggen säger vilken rad:
 
 ```
 journalctl --user -u ovdj-engine -n 30
 ```
 
-På Windows: **Show the log (and the PIN)** i ikonens meny. Rätta filen och starta motorn igen, för det gör den inte själv efter ett sådant fel. På Fedora: `systemctl --user restart ovdj-engine`. På Windows väljer du **Restart, with the setup as it is now**.
+På Windows: **Show the log (and the PIN)** i ikonens meny. Rätta filen och starta OV DJ Engine igen, för det sker inte av sig självt efter ett sådant fel. På Fedora: `systemctl --user restart ovdj-engine`. På Windows väljer du **Restart, with the setup as it is now**.
 
 **En telefon kan inte öppna sidan.** Är den på samma nät, och inte på mobildata? Står det `address = "0.0.0.0"` i inställningsfilen? Är brandväggen öppen? Se [Telefoner och fler datorer](/manual/telefoner/).
 

@@ -44,4 +44,4 @@ Slå på den i **Ställ in › ShuttlePRO**. Det inre hjulet stegar genom låten
 
 ## Bitfocus Companion
 
-Använder du redan Companion kan det trycka på genvägarna utan OV DJ Desktop. Se [motorns README](https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md#bitfocus-companion-sd-16), på engelska.
+Använder du redan Companion kan det trycka på genvägarna utan OV DJ Desktop. Se [README för OV DJ Engine](https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md#bitfocus-companion-sd-16), på engelska.

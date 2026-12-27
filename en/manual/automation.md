@@ -32,7 +32,7 @@ An alert is a bar on every screen with a few words, often with a countdown. Pres
 
 ## Write a script of your own
 
-A script is a small text file in the language [Lua](https://www.lua.org). Save it in this folder on the computer that plays, and it shows under **+ Add** within some seconds:
+A script is a small text file in the language [Lua](https://www.lua.org). Save it in this folder on the computer with OV DJ Engine, and it shows under **+ Add** within some seconds:
 
 - Fedora: `~/.config/ovdj/scripts`
 - Windows: the page **Automation & Alerts** shows the folder under the scripts
@@ -65,7 +65,7 @@ return {
 - `ovdj.after` does something later. The time is in thousandths of a second.
 - `ovdj.play`, `ovdj.stop`, `ovdj.fade`, `ovdj.handover` and `ovdj.alert` do things.
 
-The easiest way to begin: press **Show the script** on one that comes with the program, save its text under another name and change it. The full list is in [the engine's README](https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md#automation-335).
+The easiest way to begin: press **Show the script** on one that comes with the program, save its text under another name and change it. The full list is in [the README of OV DJ Engine](https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md#automation-335).
 
 > Take care that two scripts do not answer each other. If one starts a lane because another lane stopped, and a second script does the opposite, they can go on for ever. Try a new script before a game, not during one.
 

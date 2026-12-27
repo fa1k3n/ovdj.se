@@ -9,7 +9,7 @@ other: /manual/felsokning/
 |---|---|
 | No sound | Is a **blue frame** round the screen? Press the headphones button. Is there a **red dot** at Mixer? Something is muted. Is the amplifier on? |
 | "Sound lost on …" | Put the sound card's cable back, or press **Switch to standby**. |
-| **Offline — reconnecting…** | The music goes on. Use another screen, or go to the computer that plays. The app connects again by itself. |
+| **Offline — reconnecting…** | The music goes on. Use another screen, or go to the computer with OV DJ Engine. The app connects again by itself. |
 | "Not delivered · press again" | The press did not arrive. Press again. It never plays late by itself. |
 | The wrong song | **Stop now**, and then the right shortcut. |
 | **MISSING** | The file is gone from the music folder. Press another shortcut. |
@@ -19,15 +19,15 @@ After a restart of the computer, the songs, the shortcuts and the score are ther
 
 ## Before the game
 
-**The app does not find the engine.** Is the engine running? On Fedora: `systemctl --user status ovdj-engine`. On Windows: is its icon by the clock? Is the address right in **Setup › Server**?
+**The app does not find OV DJ Engine.** Is Engine running? On Fedora: `systemctl --user status ovdj-engine`. On Windows: is its icon by the clock? Is the address right in **Setup › Server**?
 
-**The engine does not start.** Most often a word in `default.toml` is wrong. The log says which line:
+**OV DJ Engine does not start.** Most often a word in `default.toml` is wrong. The log says which line:
 
 ```
 journalctl --user -u ovdj-engine -n 30
 ```
 
-On Windows: **Show the log (and the PIN)** in the menu of the icon. Correct the file and start the engine again, as it does not do so itself after such a mistake. On Fedora: `systemctl --user restart ovdj-engine`. On Windows, choose **Restart, with the setup as it is now**.
+On Windows: **Show the log (and the PIN)** in the menu of the icon. Correct the file and start OV DJ Engine again, as it does not do so itself after such a mistake. On Fedora: `systemctl --user restart ovdj-engine`. On Windows, choose **Restart, with the setup as it is now**.
 
 **A phone cannot open the page.** Is it on the same network, and not on mobile data? Is `address = "0.0.0.0"` in the setup file? Is the firewall open? See [Phones and other computers](/en/manual/phones/).
 

@@ -3,19 +3,19 @@ title: Inställningsfilen, default.toml
 description: "Arenans inställningsfil: musikmappen, högtalarna, hörlurarna och vem som kommer in."
 other: /en/manual/default-toml/
 ---
-Det som hör till arenan står i en enda textfil på datorn som spelar: var låtarna finns, vilka högtalare som används och vem som kommer in. Utan den spelar motorn din musikmapp på datorns egen ljudutgång, och släpper bara in den datorn.
+Det som hör till arenan står i en enda textfil på datorn med OV DJ Engine: var låtarna finns, vilka högtalare som används och vem som kommer in. Utan den spelar OV DJ Engine din musikmapp på datorns egen ljudutgång, och släpper bara in den datorn.
 
 | | Filen |
 |---|---|
 | Fedora | `~/.config/ovdj/default.toml`. Kopiera `/usr/share/ovdj/default.toml` till att börja med. |
-| Windows | **Change the setup…** i menyn på motorns ikon vid klockan |
+| Windows | **Change the setup…** i menyn på ikonen för OV DJ Engine vid klockan |
 
-Motorn läser filen bara när den startar. Efter en ändring:
+OV DJ Engine läser filen bara när den startar. Efter en ändring:
 
 - Fedora: `systemctl --user restart ovdj-engine`. Musiken stannar.
 - Windows: **Restart, with the setup as it is now** i samma meny.
 
-Är ett ord fel startar motorn inte, och loggen säger vilken rad det är.
+Är ett ord fel startar OV DJ Engine inte, och loggen säger vilken rad det är.
 
 ## Ett exempel
 
@@ -40,7 +40,7 @@ output = "default"
 district = 15              # matcherna att välja bland: 15 är Stockholm
 ```
 
-Skriv alltid `media`: med en inställningsfil letar motorn inte efter någon musikmapp själv. Lägg inte motorns egen datamapp i musikmappen.
+Skriv alltid `media`: med en inställningsfil letar OV DJ Engine inte efter någon musikmapp själv. Lägg inte datamappen för OV DJ Engine i musikmappen.
 
 ## Välj högtalarna
 
@@ -72,7 +72,7 @@ De behöver en utgång som ingen kanal har:
 outputs = [{ name = "HÖRLURARNA" }]
 ```
 
-Sitter du vid en annan dator än den som spelar skriver du `{ network = "desks" }` i stället. Slå sedan på **På den här datorn** i **Ställ in › Ljud** där.
+Sitter du vid en annan dator än den med OV DJ Engine skriver du `{ network = "desks" }` i stället. Slå sedan på **På den här datorn** i **Ställ in › Ljud** där.
 
 ## Mer
 

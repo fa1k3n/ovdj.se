@@ -5,12 +5,12 @@ other: /manual/kom-igang/
 ---
 ## What you need
 
-- A computer that plays, with Fedora Linux or with Windows 10 or 11. A Raspberry Pi 4 works too: see [A small player to take along](/en/manual/phones/#a-small-player-to-take-along).
+- A computer for OV DJ Engine, which plays the music, with Fedora Linux or with Windows 10 or 11. A Raspberry Pi 4 works too: see [OV DJ Engine to take along](/en/manual/phones/#ov-dj-engine-to-take-along).
 - A cable from it to the arena's sound system. A USB sound card gives better sound than most headphone jacks.
 - Your own songs as files. MP3, FLAC, WAV, Ogg, Opus and M4A play.
 - The licences your arena needs to play music in public. In Sweden that is STIM and SAMI.
 
-One computer is enough to begin with. It then runs both the engine and the app.
+One computer is enough to begin with. It then runs both OV DJ Engine and OV DJ Desktop.
 
 ## Install
 
@@ -26,19 +26,19 @@ systemctl --user enable --now ovdj-engine
 loginctl enable-linger
 ```
 
-The second line starts the engine. The third keeps the music playing when you log out, and starts the engine when the computer starts. Then open **OV DJ Desktop** in the app menu.
+The second line starts OV DJ Engine. The third keeps the music playing when you log out, and starts Engine when the computer starts. Then open **OV DJ Desktop** in the app menu.
 
 ### On Windows
 
 1. Run `ovdj-…-windows-x64.exe`. Windows warns, as the program is not signed. Press **More info** and **Run anyway**.
-2. Choose **Both, on this computer**. If the engine runs on another computer, choose only OV DJ Desktop.
-3. Start **OV DJ Desktop** from the Start menu. The engine is an icon by the clock. Its menu opens the web screen, the setup and the log.
+2. Choose **Both, on this computer**. If OV DJ Engine runs on another computer, choose only OV DJ Desktop.
+3. Start **OV DJ Desktop** from the Start menu. OV DJ Engine is an icon by the clock. Its menu opens the web screen, the setup and the log.
 
-The engine on Windows is new and little tried. Try it well before a game.
+OV DJ Engine on Windows is new and little tried. Try it well before a game.
 
 ## Your songs
 
-The engine plays the songs in your music folder: `Music`, or what it is called in your language on Fedora, such as `Musik` in Swedish. If the songs are somewhere else, write that folder in [the setup file](/en/manual/default-toml/). A new song shows in the app within some seconds.
+OV DJ Engine plays the songs in your music folder: `Music`, or what it is called in your language on Fedora, such as `Musik` in Swedish. If the songs are somewhere else, write that folder in [the setup file](/en/manual/default-toml/). A new song shows in the app within some seconds.
 
 Folders help. The tour and the web screen know these:
 
