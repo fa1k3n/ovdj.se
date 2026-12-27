@@ -19,10 +19,10 @@ Att lyssna hemma, hitta låtar och planera. Skaffa sedan låtarna som filer till
 
 ## Logga in
 
-Du behöver Spotify Premium, och Firefox på datorn som spelar. Den måste vara en vanlig PC med Fedora: Spotify spelas inte från Windows eller en Raspberry Pi.
+Du behöver Spotify Premium, och Firefox på datorn med OV DJ Engine. Den måste vara en vanlig PC med Fedora: Spotify spelas inte från Windows eller en Raspberry Pi.
 
 1. Gör en egen app på [developer.spotify.com](https://developer.spotify.com) med adressen (redirect URI) `http://127.0.0.1:8898/login`.
-2. Stoppa motorn och ge den appens Client ID en gång. Tryck på <kbd>Ctrl+C</kbd> när den har startat, och starta motorn igen:
+2. Stoppa OV DJ Engine och ge det appens Client ID en gång. Tryck på <kbd>Ctrl+C</kbd> när det har startat, och starta Engine igen:
 
    ```
    systemctl --user stop ovdj-engine

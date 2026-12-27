@@ -14,7 +14,7 @@ OV DJ spelar musiken på era matcher. Manualen är för två personer, som ofta 
 | Ord | Vad det är |
 |---|---|
 | **OV DJ Engine** | Programmet som spelar musiken. Det går på datorn som är kopplad till högtalarna. |
-| **OV DJ Desktop** | Appen du trycker i, på en dator. Det kan vara samma dator som spelar. |
+| **OV DJ Desktop** | Appen du trycker i, på en dator. Det kan vara samma dator som OV DJ Engine går på. |
 | **OV DJ Web** | Samma sak i webbläsaren, på en telefon eller en surfplatta. |
 | **Spår** | En lista med låtar för en sak som händer i matchen, till exempel hemmamål. |
 | **Genväg** | Den stora knappen i **Match** som spelar ett spår. |

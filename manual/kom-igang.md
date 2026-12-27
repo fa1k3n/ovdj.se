@@ -5,12 +5,12 @@ other: /en/manual/getting-started/
 ---
 ## Det här behövs
 
-- En dator som spelar, med Fedora Linux eller Windows 10 eller 11. En Raspberry Pi 4 går också: se [En liten spelare att ta med](/manual/telefoner/#en-liten-spelare-att-ta-med).
+- En dator till OV DJ Engine, som spelar musiken, med Fedora Linux eller Windows 10 eller 11. En Raspberry Pi 4 går också: se [OV DJ Engine att ta med](/manual/telefoner/#ov-dj-engine-att-ta-med).
 - En kabel från den till arenans ljudanläggning. Ett USB-ljudkort låter bättre än de flesta hörlursuttag.
 - Egna låtar som filer. MP3, FLAC, WAV, Ogg, Opus och M4A går att spela.
 - De licenser arenan behöver för att spela musik offentligt, från STIM och SAMI.
 
-En dator räcker till att börja med. Då har den både motorn och appen.
+En dator räcker till att börja med. Då har den både OV DJ Engine och OV DJ Desktop.
 
 ## Installera
 
@@ -26,19 +26,19 @@ systemctl --user enable --now ovdj-engine
 loginctl enable-linger
 ```
 
-Den andra raden startar motorn. Den tredje gör att musiken fortsätter när du loggar ut, och att motorn startar med datorn. Öppna sedan **OV DJ Desktop** i programmenyn.
+Den andra raden startar OV DJ Engine. Den tredje gör att musiken fortsätter när du loggar ut, och att Engine startar med datorn. Öppna sedan **OV DJ Desktop** i programmenyn.
 
 ### På Windows
 
 1. Kör `ovdj-…-windows-x64.exe`. Windows varnar, eftersom programmet inte är signerat. Tryck på **Mer information** och **Kör ändå**.
-2. Välj att installera båda på den här datorn. Går motorn på en annan dator väljer du bara OV DJ Desktop.
-3. Starta **OV DJ Desktop** från Startmenyn. Motorn är en ikon vid klockan. Dess meny öppnar webbskärmen, inställningarna och loggen.
+2. Välj att installera båda på den här datorn. Går OV DJ Engine på en annan dator väljer du bara OV DJ Desktop.
+3. Starta **OV DJ Desktop** från Startmenyn. OV DJ Engine är en ikon vid klockan. Dess meny öppnar webbskärmen, inställningarna och loggen.
 
-Motorn på Windows är ny och lite provad. Prova den ordentligt före en match.
+OV DJ Engine på Windows är nytt och lite provat. Prova det ordentligt före en match.
 
 ## Dina låtar
 
-Motorn spelar låtarna i din musikmapp: `Musik` på ett svenskt Fedora, annars oftast `Music`. Ligger låtarna någon annanstans skriver du mappens namn i [inställningsfilen](/manual/default-toml/). En ny låt syns i appen inom några sekunder.
+OV DJ Engine spelar låtarna i din musikmapp: `Musik` på ett svenskt Fedora, annars oftast `Music`. Ligger låtarna någon annanstans skriver du mappens namn i [inställningsfilen](/manual/default-toml/). En ny låt syns i appen inom några sekunder.
 
 Mappar hjälper. Rundturen och webbskärmen känner till de här:
 

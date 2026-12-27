@@ -32,7 +32,7 @@ Ett larm är en list på alla skärmar med några ord, ofta med en nedräkning. 
 
 ## Skriv ett eget skript
 
-Ett skript är en liten textfil i språket [Lua](https://www.lua.org). Spara den i den här mappen på datorn som spelar, så syns den under **+ Lägg till** inom några sekunder:
+Ett skript är en liten textfil i språket [Lua](https://www.lua.org). Spara den i den här mappen på datorn med OV DJ Engine, så syns den under **+ Lägg till** inom några sekunder:
 
 - Fedora: `~/.config/ovdj/scripts`
 - Windows: sidan **Automation & larm** visar mappen under skripten
@@ -65,7 +65,7 @@ return {
 - `ovdj.after` gör något senare. Tiden är i tusendels sekunder.
 - `ovdj.play`, `ovdj.stop`, `ovdj.fade`, `ovdj.handover` och `ovdj.alert` gör saker.
 
-Det enklaste sättet att börja: tryck på **Visa skriptet** på ett som följer med, spara dess text under ett annat namn och ändra den. Hela listan finns i [motorns README](https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md#automation-335), på engelska.
+Det enklaste sättet att börja: tryck på **Visa skriptet** på ett som följer med, spara dess text under ett annat namn och ändra den. Hela listan finns i [README för OV DJ Engine](https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md#automation-335), på engelska.
 
 > Se till att två skript inte svarar på varandra. Om ett startar ett spår för att ett annat stannade, och ett annat skript gör tvärtom, kan de hålla på för evigt. Prova ett nytt skript före en match, inte under en.
 

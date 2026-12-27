@@ -3,19 +3,19 @@ title: The setup file, default.toml
 description: "The venue's setup file: the music folder, the loudspeakers, the headphones and who gets in."
 other: /manual/default-toml/
 ---
-What belongs to the venue is in one text file on the computer that plays: where the songs are, which loudspeakers to use, and who gets in. Without it the engine plays your music folder to the computer's own sound output, and lets only that computer in.
+What belongs to the venue is in one text file on the computer with OV DJ Engine: where the songs are, which loudspeakers to use, and who gets in. Without it OV DJ Engine plays your music folder to the computer's own sound output, and lets only that computer in.
 
 | | The file |
 |---|---|
 | Fedora | `~/.config/ovdj/default.toml`. Copy `/usr/share/ovdj/default.toml` to begin. |
-| Windows | **Change the setup…** in the menu of the engine's icon by the clock |
+| Windows | **Change the setup…** in the menu of the OV DJ Engine icon by the clock |
 
-The engine reads the file only when it starts. After a change:
+OV DJ Engine reads the file only when it starts. After a change:
 
 - Fedora: `systemctl --user restart ovdj-engine`. The music stops.
 - Windows: **Restart, with the setup as it is now** in the same menu.
 
-If a word is wrong, the engine does not start, and its log says which line.
+If a word is wrong, OV DJ Engine does not start, and its log says which line.
 
 ## An example
 
@@ -40,7 +40,7 @@ output = "default"
 district = 15              # the games to choose from: 15 is Stockholm
 ```
 
-Always write `media`: with a setup file, the engine does not look for a music folder by itself. Do not put the engine's own data folder inside the music folder.
+Always write `media`: with a setup file, OV DJ Engine does not look for a music folder by itself. Do not put OV DJ Engine's own data folder inside the music folder.
 
 ## Choose the loudspeakers
 
@@ -72,7 +72,7 @@ They need an output that no channel has:
 outputs = [{ name = "THE-HEADPHONES" }]
 ```
 
-If you sit at another computer than the one that plays, write `{ network = "desks" }` instead. Then switch on **On this computer** in **Setup › Sound** there.
+If you sit at another computer than the one with OV DJ Engine, write `{ network = "desks" }` instead. Then switch on **On this computer** in **Setup › Sound** there.
 
 ## More
 
