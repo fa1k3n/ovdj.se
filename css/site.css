@@ -83,6 +83,7 @@ footer p{margin:4px 0}
 @media(pointer:coarse) and (max-width:1400px){.swish .qr,.swish .toapp{display:none}.swish .app{display:inline-block}.swish .toqr{display:inline}
 .swish input:checked~.qr{display:block}.swish input:checked~p .toapp{display:inline}.swish input:checked~.app,.swish input:checked~p .toqr{display:none}}
 .pic2{margin-top:28px}
+img.shot{height:auto}
 .soon{color:var(--mut);margin:34px 0 0}
 .soon b{color:var(--ice)}
 @media(max-width:820px){.give{display:block}.swish{text-align:left;margin-top:24px}.swish .qr{margin-left:0}}

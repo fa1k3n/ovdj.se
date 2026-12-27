@@ -11,6 +11,7 @@ GitHub Pages builds it from `main` with Jekyll. Everything is in Swedish and in 
 | `_data/manual.yml` | The manual's pages and their order |
 | `_data/ui.yml` | The words of the menu and the footer |
 | `_layouts/`, `css/` | The look |
+| `img/box/` | The owner's renderings of the OV DJ box, 1600 px wide |
 | `img/sv/`, `img/en/` | Screenshots of OV DJ in each language, with invented songs, teams and players |
 
 **When OV DJ changes,** change both languages here, and the date at the end of `manual/index.md` and `en/manual/index.md`. The words in bold are
