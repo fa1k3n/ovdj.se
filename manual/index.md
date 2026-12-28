@@ -28,4 +28,4 @@ Ord i fetstil är orden på skärmen. Genvägarna som följer med har engelska n
 
 OV DJ är fri programvara, skapad av Johan Falkenström. Den kostar inget. Gillar du den? [Ge en gåva till UNICEF](#give).
 
-> Manualen följer OV DJ som det var den 26 december 2026. OV DJ byggs fortfarande, och en nyare version kan se lite annorlunda ut.
+> Manualen följer OV DJ som det var den 28 december 2026. OV DJ byggs fortfarande, och en nyare version kan se lite annorlunda ut.

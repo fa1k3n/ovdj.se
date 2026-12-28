@@ -1,0 +1,91 @@
+---
+title: "Tekniken bakom OV DJ"
+description: "OV DJ Engine, protokollet OVCP, Lua-skript, matchdata från OVR, Raspberry Pi och arkitekturen i LikeC4. Öppen källkod."
+lang: sv
+permalink: /teknik/
+other: /en/tech/
+---
+
+<section class="first">
+<h1>Tekniken bakom OV&nbsp;DJ</h1>
+<p class="lead">För dig som undrar vad som händer när någon trycker på Hemmamål. Du behöver inget av det här för att spela musik på en match.</p>
+<p><a class="btn" href="https://github.com/fa1k3n/ovdj">Källkoden på GitHub</a></p>
+<img class="shot" src="/img/sv/tech.svg" width="1200" height="724" alt="Skärmarna OV DJ Desktop, OV DJ Web och Companion talar OVCP med OV DJ Engine, som läser musikmappen, Spotify och OVR och spelar i arenans högtalare" style="margin-top:46px">
+</section>
+
+<section id="engine">
+<h2>OV DJ Engine</h2>
+<p class="sub">Ett program i Rust på datorn vid högtalarna. Det äger musiken och matchen. Skärmarna visar bara vad det säger, så en telefon kan dö utan att låten gör det.</p>
+<ul class="f">
+<li><b>Regler utan omvärld</b>Kärnan får kommandot och tiden, och ger svar, händelser och ljudinstruktioner. Den rör varken nät, disk eller ljudkort, så varje match går att spela om exakt.</li>
+<li><b>Spår som lager</b>Ett högre lager täcker ett lägre. Därför kan pausmusiken tystna för en mållåt och komma tillbaka där den var.</li>
+<li><b>Överlever ett avbrott</b>Läget sparas efter varje ändring. Kraschar programmet startas det igen, och tappas ljudkortet provas det på nytt.</li>
+<li><b>Lika starkt</b>Låtarna mäts i LUFS (EBU R 128) och spelas på samma nivå.</li>
+<li><b>På takten</b>Tempo och taktslag mäts i dina filer, så två låtar kan mötas slag på slag.</li>
+<li><b>Ljud över nätet</b>Lyssna i hörlurarna vid en annan dator, eller prata i dess mikrofon.</li>
+</ul>
+</section>
+
+<section id="ovcp">
+<h2>OVCP, ett protokoll du kan skriva för hand</h2>
+<p class="sub">On Venue Control Protocol är rader med text, i samma anda som CasparCG:s. TCP på port 5270, WebSocket på 5271, samma kommandon på båda. Så här ser ett mål ut:</p>
+<pre><code>&gt; REQ 7 PLAY 1-60
+&lt; RES 7 202 PLAY OK
+&lt; 101 PLAY
+&lt; {"layer":"1-60","clip":"goals/rock-the-rink","position":24000,"length":198000}</code></pre>
+<p class="sub">Varje skärm får händelsen. Numret efter REQ gör att ett kommando som skickas om efter ett avbrott bara utförs en gång. En skärm på en annan dator paras ihop med en PIN-kod. <a href="https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md">Hela protokollet</a></p>
+</section>
+
+<section id="skarmar">
+<h2>Skärmar och kontroller</h2>
+<ul class="f">
+<li><b>OV DJ Desktop</b>Qt 6, i C++ och QML. För Fedora Linux och Windows.</li>
+<li><b>OV DJ Web</b>En webbsida som OV DJ Engine lämnar ut, för telefoner och surfplattor. Den kan läggas på hemskärmen som en app.</li>
+<li><b>Stream Deck</b>Flera storlekar, direkt över USB. Knapparna ritas från läget i matchen.</li>
+<li><b>DJ-kontroller och jogghjul</b>MIDI-kontroller som du lär in knapp för knapp, och Contour ShuttlePRO v2.</li>
+<li><b>Bitfocus Companion</b>Skickar OVCP-rader som vilken TCP-klient som helst.</li>
+<li><b>Språkmodeller</b>En MCP-server som är av från början. Den hjälper till att planera, men kan inte starta eller stoppa något.</li>
+</ul>
+</section>
+
+<section id="lua">
+<h2>Automation i Lua</h2>
+<p class="sub">Åtta skript följer med: mållåt vid mål, nedräkning, en minut kvar och fler. Ett eget är en fil i en mapp, och läses in inom ett par sekunder när du sparar den. Det här spelar tutan när hemmalaget gör mål:</p>
+<pre><code>return {
+  name = "Tuta vid hemmamål",
+  run = function()
+    ovdj.on("goal", function(e)
+      if e.side == "home" then ovdj.play("2-20") end
+    end)
+  end,
+}</code></pre>
+<p class="sub">Ett skript kan inte låsa musiken. Det som skickar 200 kommandon på 10 sekunder stängs av.</p>
+</section>
+
+<section id="ovr">
+<h2>Matchdata från OVR</h2>
+<p class="sub">För svenska hockeymatcher läser OV DJ Engine de öppna sidorna i förbundets matchtjänst var tionde sekund, och jämför med förra gången. Ställning, klocka, mål, utvisningar och lag går till alla skärmar. OVR ligger lite efter, så målknappen trycker du på själv. Matchklockan går också att ställa och starta för hand.</p>
+</section>
+
+<section id="pi">
+<h2>På en Raspberry Pi</h2>
+<p class="sub">En Raspberry Pi 4 med ett USB-ljudkort räcker för OV DJ Engine. Den kan göra ett eget wifi, så att telefonerna når den utan arenans nät. <a href="https://github.com/fa1k3n/ovdj/blob/main/packaging/kit/GUIDE.md">Guiden</a> (på engelska) visar hur du bygger en. Den färdiga varianten är <a href="/box/">OV DJ box</a>, som kommer.</p>
+</section>
+
+<section id="arkitektur">
+<h2>Arkitekturen, ritad från koden</h2>
+<p class="sub">OV DJ är beskrivet i LikeC4: delarna, lagren och allt som går i en ring. Ett test läser vilka filer som använder varandra och säger ifrån när bilden och koden inte stämmer. Här är vägen för ett tryck, från knappen till reglerna och tillbaka:</p>
+<a href="https://github.com/fa1k3n/ovdj/blob/main/docs/architecture/README.md"><img class="shot" src="/img/tech-press.webp" width="1532" height="360" alt="LikeC4: ett tryck går från sidan, genom Desktops förbindelse, till OV DJ Engines nav och kärna, och svaret går samma väg tillbaka" loading="lazy"></a>
+<p class="sub" style="margin-top:18px"><a href="https://github.com/fa1k3n/ovdj/blob/main/docs/architecture/README.md">Alla diagrammen</a></p>
+</section>
+
+<section id="test">
+<h2>Provspelat av en dator</h2>
+<p class="sub">Matcher skrivs som textfiler och spelas med låtsad klocka och låtsat ljud. Påhittade matcher med slumpade kommandon letar efter det ingen tänkte på. Skrivbordsappen körs av Robot Framework, som klickar som en människa.</p>
+</section>
+
+<section id="kallkod">
+<h2>Öppen källkod</h2>
+<p class="sub">OV DJ är fri programvara under GNU GPL 3. Använd den, ändra den och ge den vidare. Fel och idéer tas emot på <a href="https://github.com/fa1k3n/ovdj/issues">GitHub</a>.</p>
+<p><a class="btn" href="https://github.com/fa1k3n/ovdj">Till källkoden</a><a class="btn ghost" href="/manual/default-toml/">Inställningsfilen</a></p>
+</section>

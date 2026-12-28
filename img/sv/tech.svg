@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 724" font-family="Barlow, Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title>OV DJ: skärmar talar OVCP med OV DJ Engine, som spelar musikmappen och Spotify</title>
+<defs><marker id="e5fe0d4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5fe0d4"/></marker><marker id="s5fe0d4" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10 0L0 5L10 10z" fill="#5fe0d4"/></marker><marker id="ef0a050" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0a050"/></marker><marker id="sf0a050" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10 0L0 5L10 10z" fill="#f0a050"/></marker><marker id="e4ad07a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4ad07a"/></marker><marker id="s4ad07a" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10 0L0 5L10 10z" fill="#4ad07a"/></marker></defs>
+<rect width="1200" height="724" rx="20" fill="#0d1f26"/>
+<text x="40" y="44" font-size="13" fill="#5fe0d4" font-weight="700" text-anchor="start">SKÄRMAR</text>
+<text x="1160" y="44" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="end">De visar och skickar kommandon. Hur många som helst, alla i takt.</text>
+<rect x="40" y="60" width="350" height="96" rx="14" fill="#11272f" stroke="#2a4a53" stroke-width="1.5"/>
+<text x="215.0" y="92.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">OV DJ Desktop</text>
+<text x="215.0" y="114.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">förbereder och spelar matchen</text>
+<text x="215.0" y="134.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">styr Stream Deck och DJ-kontroller</text>
+<rect x="425" y="60" width="350" height="96" rx="14" fill="#11272f" stroke="#2a4a53" stroke-width="1.5"/>
+<text x="600.0" y="92.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">OV DJ Web</text>
+<text x="600.0" y="114.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">telefon, surfplatta eller webbläsare</text>
+<text x="600.0" y="134.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">OV DJ Engine lämnar ut sidan</text>
+<rect x="810" y="60" width="350" height="96" rx="14" fill="#11272f" stroke="#2a4a53" stroke-width="1.5"/>
+<text x="985.0" y="92.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Companion, skript, en terminal</text>
+<text x="985.0" y="114.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">protokollet är vanlig text</text>
+<text x="985.0" y="134.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">allt som kan öppna en socket</text>
+<line x1="215" y1="164" x2="215" y2="232" stroke="#5fe0d4" stroke-width="2.5" marker-end="url(#e5fe0d4)" marker-start="url(#s5fe0d4)"/>
+<text x="231" y="194" font-size="14" fill="#5fe0d4" font-weight="600" text-anchor="start">OVCP över TCP</text>
+<text x="231" y="213" font-size="13" fill="#9ab0b5" font-weight="400" text-anchor="start">port 5270</text>
+<line x1="600" y1="164" x2="600" y2="232" stroke="#5fe0d4" stroke-width="2.5" marker-end="url(#e5fe0d4)" marker-start="url(#s5fe0d4)"/>
+<text x="616" y="194" font-size="14" fill="#5fe0d4" font-weight="600" text-anchor="start">OVCP över WebSocket</text>
+<text x="616" y="213" font-size="13" fill="#9ab0b5" font-weight="400" text-anchor="start">port 5271, för webbläsare</text>
+<line x1="985" y1="164" x2="985" y2="232" stroke="#5fe0d4" stroke-width="2.5" marker-end="url(#e5fe0d4)" marker-start="url(#s5fe0d4)"/>
+<text x="1001" y="194" font-size="14" fill="#5fe0d4" font-weight="600" text-anchor="start">OVCP över TCP</text>
+<text x="1001" y="213" font-size="13" fill="#9ab0b5" font-weight="400" text-anchor="start">port 5270</text>
+<rect x="40" y="240" width="1120" height="300" rx="18" fill="#0f2f35" stroke="#5fe0d4" stroke-width="2"/>
+<text x="64" y="272" font-size="20" fill="#eef3f4" font-weight="700" text-anchor="start">OV DJ Engine</text>
+<text x="1136" y="272" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="end">ett program, på datorn med ljudet</text>
+<rect x="64" y="290" width="1072" height="60" rx="14" fill="#163a41" stroke="#2a4a53" stroke-width="1.5"/>
+<text x="600.0" y="314.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">OVCP: ett nav för alla skärmar</text>
+<text x="600.0" y="336.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">kommandon in, händelser ut, samma rader på TCP och WebSocket</text>
+<rect x="64" y="364" width="804" height="72" rx="14" fill="#163a41" stroke="#2a4a53" stroke-width="1.5"/>
+<text x="466.0" y="394.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Matchen</text>
+<text x="466.0" y="416.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">spår, köer och mixar · vad som spelas, väntar och kommer tillbaka · ställning, klocka</text>
+<rect x="884" y="364" width="252" height="72" rx="14" fill="#163a41" stroke="#2a4a53" stroke-width="1.5"/>
+<text x="1010.0" y="394.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Sparat på disk</text>
+<text x="1010.0" y="416.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">matchen som den är, och sessioner</text>
+<rect x="64" y="450" width="250" height="72" rx="14" fill="#163a41" stroke="#f0a050" stroke-width="1.5"/>
+<text x="189.0" y="480.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Läser musikmappen</text>
+<text x="189.0" y="502.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">ser nya filer</text>
+<rect x="338" y="450" width="250" height="72" rx="14" fill="#163a41" stroke="#f0a050" stroke-width="1.5"/>
+<text x="463.0" y="480.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Spotify in</text>
+<text x="463.0" y="502.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">tar emot spelarens ljud</text>
+<rect x="612" y="450" width="250" height="72" rx="14" fill="#163a41" stroke="#f0a050" stroke-width="1.5"/>
+<text x="737.0" y="480.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Läser OVR</text>
+<text x="737.0" y="502.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">händelser och lag</text>
+<rect x="886" y="450" width="250" height="72" rx="14" fill="#163a41" stroke="#4ad07a" stroke-width="1.5"/>
+<text x="1011.0" y="480.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Ljudet</text>
+<text x="1011.0" y="502.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">mixar, toningar</text>
+<text x="40" y="600" font-size="13" fill="#eef3f4" font-weight="400" text-anchor="middle"></text>
+<rect x="64" y="602" width="250" height="92" rx="14" fill="#11272f" stroke="#f0a050" stroke-width="1.5"/>
+<text x="189.0" y="642.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Musikmappen</text>
+<text x="189.0" y="664.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">mp3, flac, wav, omslag</text>
+<line x1="189" y1="594" x2="189" y2="530" stroke="#f0a050" stroke-width="2.5" marker-end="url(#ef0a050)"/>
+<rect x="338" y="602" width="250" height="92" rx="14" fill="#11272f" stroke="#f0a050" stroke-width="1.5"/>
+<text x="463.0" y="632.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Spotifys webbspelare</text>
+<text x="463.0" y="654.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">i en webbläsare utan fönster</text>
+<text x="463.0" y="674.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">för privat lyssning</text>
+<line x1="463" y1="594" x2="463" y2="530" stroke="#f0a050" stroke-width="2.5" marker-end="url(#ef0a050)"/>
+<rect x="612" y="602" width="250" height="92" rx="14" fill="#11272f" stroke="#f0a050" stroke-width="1.5"/>
+<text x="737.0" y="632.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">OVR</text>
+<text x="737.0" y="654.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">förbundets matchsidor</text>
+<text x="737.0" y="674.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">på swehockey.se</text>
+<line x1="737" y1="594" x2="737" y2="530" stroke="#f0a050" stroke-width="2.5" marker-end="url(#ef0a050)"/>
+<rect x="886" y="602" width="250" height="92" rx="14" fill="#11272f" stroke="#4ad07a" stroke-width="1.5"/>
+<text x="1011.0" y="632.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Ljudutgångar</text>
+<text x="1011.0" y="654.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">arenans högtalare,</text>
+<text x="1011.0" y="674.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">en eller flera kanaler</text>
+<line x1="1011" y1="530" x2="1011" y2="594" stroke="#4ad07a" stroke-width="2.5" marker-end="url(#e4ad07a)"/>
+</svg>
