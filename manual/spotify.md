@@ -3,7 +3,7 @@ title: Spotify och dess regler
 description: Vad Spotify får användas till i OV DJ, och hur du loggar in.
 other: /en/manual/spotify/
 ---
-> Spotify är för privat lyssning, inte för matcher. Använd dina egna filer i arenan.
+> Spotify är för privat lyssning. Använd dina egna filer på matcher.
 
 [Spotifys regler](https://developer.spotify.com/policy) säger i korthet:
 
@@ -19,7 +19,7 @@ Att lyssna hemma, hitta låtar och planera. Skaffa sedan låtarna som filer till
 
 ## Logga in
 
-Du behöver Spotify Premium, och Firefox på datorn med OV DJ Engine. Den måste vara en vanlig PC med Fedora: Spotify spelas inte från Windows eller en Raspberry Pi.
+Du behöver Spotify Premium, och Firefox på datorn med OV DJ Engine. Det ska vara en PC med Fedora: Spotify spelas inte från Windows än. På en Raspberry Pi behövs Chromium i stället, och en modul från Google som **Ställ in › Spotify** hämtar när du säger ja.
 
 1. Gör en egen app på [developer.spotify.com](https://developer.spotify.com) med adressen (redirect URI) `http://127.0.0.1:8898/login`.
 2. Stoppa OV DJ Engine och ge det appens Client ID en gång. Tryck på <kbd>Ctrl+C</kbd> när det har startat, och starta Engine igen:

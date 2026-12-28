@@ -43,7 +43,7 @@ On Windows: **Show the log (and the PIN)** in the menu of the icon. Correct the 
 
 **It crackles.** If `buffer` is in the setup file, take it away or use a higher number.
 
-**Spotify does not play.** See [Spotify](/en/manual/spotify/). It does not play from Windows or a Raspberry Pi.
+**Spotify does not play.** See [Spotify](/en/manual/spotify/). It does not play from Windows yet. On a Raspberry Pi it needs a module from Google.
 
 ## Tell us
 

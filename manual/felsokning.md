@@ -43,7 +43,7 @@ På Windows: **Show the log (and the PIN)** i ikonens meny. Rätta filen och sta
 
 **Det knastrar.** Står `buffer` i inställningsfilen, ta bort den eller skriv en högre siffra.
 
-**Spotify spelar inte.** Se [Spotify](/manual/spotify/). Det spelas inte från Windows eller en Raspberry Pi.
+**Spotify spelar inte.** Se [Spotify](/manual/spotify/). Det spelas inte från Windows än. På en Raspberry Pi behöver det en modul från Google.
 
 ## Berätta för oss
 
