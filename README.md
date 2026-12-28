@@ -15,7 +15,7 @@ GitHub Pages builds it from `main` with Jekyll. Everything is in Swedish and in 
 | `_data/manual.yml` | The manual's pages and their order |
 | `_data/ui.yml` | The words of the menu, the footer and the end of the sport pages |
 | `_layouts/`, `css/` | The look |
-| `img/box/` | The owner's renderings of the OV DJ box, 1600 px wide |
+| `img/box/` | The owner's renderings of the OV DJ box, 1600 px wide: `photo` is the main picture |
 | `img/tech-press.webp`, `img/sv/tech.svg` | Pictures from OV DJ's own documentation, `docs/architecture` and `assets/architecture.svg` in fa1k3n/ovdj |
 | `img/sv/`, `img/en/` | Screenshots of OV DJ in each language, with invented songs, teams and players |
 
