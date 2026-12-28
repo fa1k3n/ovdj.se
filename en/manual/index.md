@@ -28,4 +28,4 @@ Bold words are the words on the screen.
 
 OV DJ is free software, created by Johan Falkenström. It costs nothing. Like it? [Give a gift to UNICEF](#give).
 
-> The manual follows OV DJ as it was on 26 December 2026. OV DJ is still being built, and a newer version can look a little different.
+> The manual follows OV DJ as it was on 28 December 2026. OV DJ is still being built, and a newer version can look a little different.

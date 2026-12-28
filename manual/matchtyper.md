@@ -27,35 +27,43 @@ Stoppa musiken först.
 
 **Börja från den** visar först vad som kommer, vad som försvinner och vilka låtar som saknas. Inget ändras förrän du säger ja. Matchtyperna som följer med programmet går inte att ändra: spara din egen under ett annat namn.
 
-## Andra sporter än ishockey
+## Färdiga matchtyper
 
-Matchtyperna som följer med i dag är för ishockey. För bandy, konståkning eller skridskodisco gör du egna spår och sparar dem som en matchtyp. Matchtyper för bandy och konståkning är planerade.
+I **Sessioner** finns en färdig matchtyp för varje sport. Tryck på **Börja från den**, och lägg sedan dina låtar på spåren i **Låtlista**. Vill du ändra något gör du det och sparar som din egen.
+
+| Matchtyp | Vad du får |
+|---|---|
+| **Hockey** | Hemmamål, bortamål, utvisning, powerplay, pausmusik, periodpaus och publikljud, med engelska namn |
+| **Handboll** | Hemmamål, bortamål, 7-meterskast, utvisning, timeout, pausmusik, halvtid och publikljud. 2 × 30 minuter |
+| **Basket** | Korg och trea för varje lag, straffkast, timeout, startfemman, pausmusik, halvtid och publikljud. 4 × 10 minuter |
+| **Wrestling** | Sex wrestlare, ringklocka, titelfanfar, jubel, burop och pausmusik |
+
+Matchtyper för bandy och konståkning är planerade. Till skridskodisco och annat gör du egna spår och sparar dem som en matchtyp.
 
 ### En wrestlingshow
 
-1. Gör ett spår för varje wrestler i **Låtlista** och lägg entrémusiken där. Lägg in låten flera gånger om den ska spelas igen när wrestlern vinner.
-2. I **Media** drar du den gula kanten dit musiken ska slå till.
-3. Gör ett spår med alla entréer i programmets ordning, om du vill trycka på samma knapp hela kvällen.
-4. Gör gonggongen och jublet med **+ Ny ljudeffekt**, så hörs de ovanpå musiken.
-5. Lägg pausmusiken i ett eget spår som spelar vidare och börjar om.
-6. Prova en avbrytning: starta en entré och tryck på en annan. Den nya tar över direkt.
-7. Spara allt som en matchtyp till nästa show.
+1. Börja från **Wrestling**. Döp spåren till era wrestlare i **Låtlista**, och ta bort dem du inte behöver.
+2. Lägg entrémusiken på varje wrestlares spår. Lägg in låten flera gånger om den ska spelas igen när wrestlaren vinner.
+3. I **Media** drar du den gula kanten dit musiken ska slå till.
+4. Vill du trycka på samma knapp hela kvällen? Gör ett eget spår med alla entréer i programmets ordning.
+5. Prova en avbrytning: starta en entré och tryck på en annan. Den nya tar över direkt.
+6. Spara allt som en matchtyp till nästa show.
 
 Remsan med ställningen är för matcher. Låt den vara.
 
 ### Handboll och basket
 
-1. Gör ett spår för varje sak som händer: mål, 7-meter och timeout, eller startfemman, straffkast och periodpaus.
+1. Börja från **Handboll** eller **Basket**, och lägg dina låtar på spåren.
 2. Välj i **Media** bara den del av låten som hinner spelas innan spelet går vidare, till exempel tolv sekunder.
-3. Gör tutan, jublet, korgen och trepoängaren med **+ Ny ljudeffekt**, så hörs de ovanpå musiken.
-4. Välj en del på en minut till timeouten. Då är musiken slut när den är det.
-5. Handboll: gör matchformatet 2 × 30 minuter, se nedan. Startar du klockan för hand kan **En minut kvar av en period** säga till.
-6. Basket: matchformatet har högst tre perioder i dag. Använd OV DJ till musiken och hallens egen tavla till klockan.
-7. Spara allt som en matchtyp.
+3. Välj en del på en minut till timeouten. Då är musiken slut när den är det.
+4. Starta klockan för hand när spelet börjar. Då säger OV DJ till när en halvlek eller period snart är slut, och musiken i pausen börjar när den är det. Stanna klockan när den stannar i hallen.
+5. Spara allt som en matchtyp.
+
+OV DJ läser inte skottklockan.
 
 ### Perioder
 
-Under **Matchformat** väljer du hur många perioder det är och hur långa de är. **+ Eget…** gör ett nytt, till exempel 2 × 45 minuter. Tre perioder är det högsta.
+Under **Matchformat** väljer du hur många perioder det är och hur långa de är. **+ Eget…** gör ett nytt, till exempel 2 × 45 minuter.
 
 ## Gör Match till din egen
 

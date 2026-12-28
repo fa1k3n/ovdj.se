@@ -7,11 +7,16 @@ GitHub Pages builds it from `main` with Jekyll. Everything is in Swedish and in 
 | Folder | What it is |
 |---|---|
 | `index.html`, `en/index.html` | The front page |
+| `hockey.html`, `wrestling.html`, `handboll.html`, `basket.html`, and `en/` | A page for each sport, for the person who runs the music. No technology here |
+| `teknik.html`, `en/tech.html` | Everything technical. Linked once, at the bottom of the front page and of each sport page |
+| `box.html`, `en/box.html` | The OV DJ box, which is coming |
+| `_includes/start.html` | The end of each sport page: try it, get started, the tech link |
 | `manual/`, `en/manual/` | The manual, a Markdown file for each page. `other` at its top is the same page in the other language |
 | `_data/manual.yml` | The manual's pages and their order |
-| `_data/ui.yml` | The words of the menu and the footer |
+| `_data/ui.yml` | The words of the menu, the footer and the end of the sport pages |
 | `_layouts/`, `css/` | The look |
 | `img/box/` | The owner's renderings of the OV DJ box, 1600 px wide |
+| `img/tech-press.webp`, `img/sv/tech.svg` | Pictures from OV DJ's own documentation, `docs/architecture` and `assets/architecture.svg` in fa1k3n/ovdj |
 | `img/sv/`, `img/en/` | Screenshots of OV DJ in each language, with invented songs, teams and players |
 
 **When OV DJ changes,** change both languages here, and the date at the end of `manual/index.md` and `en/manual/index.md`. The words in bold are

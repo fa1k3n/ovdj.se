@@ -12,7 +12,7 @@
 <body>
 <div class="wrap">
 <header><a class="home" href="{{ ui.home }}"><img src="/img/ovdj.svg" alt=""><b>On Venue DJ</b></a>
-<nav>{% for n in ui.nav %}<a class="wide" href="{{ n.u }}">{{ n.t }}</a>{% endfor %}<a href="{{ ui.manual }}">{{ ui.man }}</a><a href="{{ page.other }}" lang="{{ ol }}" hreflang="{{ ol }}">{{ ui.other }}</a></nav></header>
+<nav>{% for n in ui.nav %}<a class="s" href="{{ n.u }}"{% if n.u == page.url %} aria-current="page"{% endif %}>{{ n.t }}</a>{% endfor %}<a href="{{ ui.manual }}">{{ ui.man }}</a><a href="{{ page.other }}" lang="{{ ol }}" hreflang="{{ ol }}">{{ ui.other }}</a></nav></header>
 {{ content }}
 <footer>
 {% include give.html %}<p><b>On Venue DJ</b> · {{ ui.made }}</p>

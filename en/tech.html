@@ -1,0 +1,91 @@
+---
+title: "The tech behind OV DJ"
+description: "OV DJ Engine, the OVCP protocol, Lua scripts, game data from OVR, the Raspberry Pi and the architecture in LikeC4. Open source."
+lang: en
+permalink: /en/tech/
+other: /teknik/
+---
+
+<section class="first">
+<h1>The tech behind OV&nbsp;DJ</h1>
+<p class="lead">For you who wonder what happens when somebody presses Home goal. You need none of this to play music at a game.</p>
+<p><a class="btn" href="https://github.com/fa1k3n/ovdj">The source on GitHub</a></p>
+<img class="shot" src="/img/en/tech.svg" width="1200" height="724" alt="The screens OV DJ Desktop, OV DJ Web and Companion talk OVCP to OV DJ Engine, which reads the music folder, Spotify and OVR and plays to the arena's loudspeakers" style="margin-top:46px">
+</section>
+
+<section id="engine">
+<h2>OV DJ Engine</h2>
+<p class="sub">One program in Rust on the computer at the loudspeakers. It owns the music and the game. The screens only show what it says, so a phone can die without the song dying too.</p>
+<ul class="f">
+<li><b>Rules without a world</b>The core gets the command and the time, and gives replies, events and audio instructions. It touches no network, disk or sound card, so any game can be played again exactly.</li>
+<li><b>Lanes as layers</b>A higher layer covers a lower one. That is how the break music goes silent for a goal song and comes back where it was.</li>
+<li><b>Survives a failure</b>The state is saved after every change. If the program crashes it is started again, and a lost sound card is tried anew.</li>
+<li><b>Equally loud</b>The songs are measured in LUFS (EBU R 128) and played at the same level.</li>
+<li><b>On the beat</b>Tempo and beats are measured in your files, so two songs can meet beat on beat.</li>
+<li><b>Sound over the network</b>Listen in the headphones at another computer, or talk into its microphone.</li>
+</ul>
+</section>
+
+<section id="ovcp">
+<h2>OVCP, a protocol you can type by hand</h2>
+<p class="sub">The On Venue Control Protocol is lines of text, in the manner of CasparCG's. TCP on port 5270, WebSocket on 5271, the same commands on both. This is what a goal looks like:</p>
+<pre><code>&gt; REQ 7 PLAY 1-60
+&lt; RES 7 202 PLAY OK
+&lt; 101 PLAY
+&lt; {"layer":"1-60","clip":"goals/rock-the-rink","position":24000,"length":198000}</code></pre>
+<p class="sub">Every screen gets the event. The number after REQ means that a command sent again after a break is only done once. A screen on another computer is paired with a PIN. <a href="https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md">The whole protocol</a></p>
+</section>
+
+<section id="screens">
+<h2>Screens and controllers</h2>
+<ul class="f">
+<li><b>OV DJ Desktop</b>Qt 6, in C++ and QML. For Fedora Linux and Windows.</li>
+<li><b>OV DJ Web</b>A web page that OV DJ Engine serves, for phones and tablets. It can be put on the home screen as an app.</li>
+<li><b>Stream Deck</b>Several sizes, straight over USB. The keys are drawn from the state of the game.</li>
+<li><b>DJ controllers and a jog wheel</b>MIDI controllers that you teach key by key, and the Contour ShuttlePRO v2.</li>
+<li><b>Bitfocus Companion</b>Sends OVCP lines like any other TCP client.</li>
+<li><b>Language models</b>An MCP server that is off until you switch it on. It helps with planning, but can neither start nor stop anything.</li>
+</ul>
+</section>
+
+<section id="lua">
+<h2>Automation in Lua</h2>
+<p class="sub">Eight scripts come with it: goal song at a goal, a countdown, one minute left and more. One of your own is a file in a folder, and is read within a couple of seconds when you save it. This one plays the horn when the home team scores:</p>
+<pre><code>return {
+  name = "Horn at a home goal",
+  run = function()
+    ovdj.on("goal", function(e)
+      if e.side == "home" then ovdj.play("2-20") end
+    end)
+  end,
+}</code></pre>
+<p class="sub">A script cannot lock up the music. One that sends 200 commands in 10 seconds is switched off.</p>
+</section>
+
+<section id="ovr">
+<h2>Game data from OVR</h2>
+<p class="sub">For Swedish hockey games, OV DJ Engine reads the public pages of the federation's game service every ten seconds and compares them with the time before. Score, clock, goals, penalties and teams go to every screen. OVR is a little behind, so the goal button is yours to press. The game clock can also be set and started by hand.</p>
+</section>
+
+<section id="pi">
+<h2>On a Raspberry Pi</h2>
+<p class="sub">A Raspberry Pi 4 with a USB sound card is enough for OV DJ Engine. It can make its own Wi-Fi, so that the phones reach it without the arena's network. <a href="https://github.com/fa1k3n/ovdj/blob/main/packaging/kit/GUIDE.md">The guide</a> shows how to build one. The ready-made one is <a href="/en/box/">the OV DJ box</a>, which is coming.</p>
+</section>
+
+<section id="architecture">
+<h2>The architecture, drawn from the code</h2>
+<p class="sub">OV DJ is described in LikeC4: the parts, the layers and everything that goes round in a loop. A test reads which files use each other and says so when the picture and the code do not agree. This is the way of a press, from the button to the rules and back:</p>
+<a href="https://github.com/fa1k3n/ovdj/blob/main/docs/architecture/README.md"><img class="shot" src="/img/tech-press.webp" width="1532" height="360" alt="LikeC4: a press goes from the page, through the desktop's connection, to the hub and the core of OV DJ Engine, and the answer goes the same way back" loading="lazy"></a>
+<p class="sub" style="margin-top:18px"><a href="https://github.com/fa1k3n/ovdj/blob/main/docs/architecture/README.md">All the diagrams</a></p>
+</section>
+
+<section id="tests">
+<h2>Rehearsed by a computer</h2>
+<p class="sub">Games are written as text files and played with a pretend clock and pretend sound. Made-up games of random commands look for what nobody thought of. The desktop app is run by Robot Framework, which clicks as a person would.</p>
+</section>
+
+<section id="source">
+<h2>Open source</h2>
+<p class="sub">OV DJ is free software under the GNU GPL 3. Use it, change it and pass it on. Faults and ideas are welcome on <a href="https://github.com/fa1k3n/ovdj/issues">GitHub</a>.</p>
+<p><a class="btn" href="https://github.com/fa1k3n/ovdj">To the source</a><a class="btn ghost" href="/en/manual/default-toml/">The setup file</a></p>
+</section>

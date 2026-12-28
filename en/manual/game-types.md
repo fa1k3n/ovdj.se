@@ -27,35 +27,43 @@ Stop the music first.
 
 **Start from it** shows first what comes, what goes and which songs are missing. Nothing changes until you say yes. The game types that come with the program cannot be changed: save your own under another name.
 
-## Other sports than hockey
+## Ready game types
 
-The game types that come with the program today are for hockey. For bandy, figure skating or a skating disco, make lanes of your own and save them as a game type. Game types for bandy and figure skating are planned.
+**Sessions** has a ready game type for each sport. Press **Start from it**, and then add your songs to the lanes in the **Set list**. If you want to change something, do so and save it as your own.
+
+| Game type | What you get |
+|---|---|
+| **Hockey** | Home goal, away goal, penalty, power play, break music, intermission and crowd sounds |
+| **Handball** | Home goal, away goal, 7-metre throw, suspension, time-out, break music, half-time and crowd sounds. 2 × 30 minutes |
+| **Basketball** | Basket and three for each team, free throw, time-out, the starting five, break music, half-time and crowd sounds. 4 × 10 minutes |
+| **Professional wrestling** | Six wrestlers, the bell, a title fanfare, cheers, boos and intermission music |
+
+Game types for bandy and figure skating are planned. For a skating disco or anything else, make lanes of your own and save them as a game type.
 
 ### A wrestling show
 
-1. Make a lane for each wrestler in the **Set list** and put the entrance music there. Add the song more than once if it is to play again when the wrestler wins.
-2. In **Media**, drag the yellow edge to where the music is to hit.
-3. Make one lane with all the entrances in the order of the card, if you want to press the same button all evening.
-4. Make the bell and the cheer with **+ Add a sound effect**, so that they sound on top of the music.
-5. Put the intermission music in a lane of its own that plays on and starts over.
-6. Try an interruption: start one entrance and press another. The new one takes over at once.
-7. Save it all as a game type for the next show.
+1. Start from **Professional wrestling**. Give the lanes your wrestlers' names in the **Set list**, and remove those you do not need.
+2. Add the entrance music to each wrestler's lane. Add the song more than once if it should play again when the wrestler wins.
+3. In **Media**, drag the yellow edge to where the music should hit.
+4. Rather press the same button all evening? Make a lane of your own with all the entrances in the order of the card.
+5. Try an interruption: start an entrance and press another. The new one takes over at once.
+6. Save it all as a game type for the next show.
 
 The strip with the score is for games. Leave it alone.
 
 ### Handball and basketball
 
-1. Make a lane for each thing that happens: goals, 7-metre throw and time-out, or the starting five, free throws and the quarter break.
+1. Start from **Handball** or **Basketball**, and add your songs to the lanes.
 2. In **Media**, choose only the part of the song that has time to play before the game goes on, for example twelve seconds.
-3. Make the horn, the cheer, the basket and the three-pointer with **+ Add a sound effect**, so that they sound on top of the music.
-4. Choose a part of one minute for the time-out. Then the music is over when the time-out is.
-5. Handball: make the game format 2 × 30 minutes, see below. If you start the clock by hand, **One minute left of a period** can tell you.
-6. Basketball: the game format has at most three periods today. Use OV DJ for the music and the hall's own board for the clock.
-7. Save it all as a game type.
+3. Choose a part of one minute for the time-out. Then the music is over when the time-out is.
+4. Start the clock by hand when play begins. OV DJ then tells you when a half or a quarter is nearly over, and the break's music starts when it is. Stop the clock when the one in the hall stops.
+5. Save it all as a game type.
+
+OV DJ does not read the shot clock.
 
 ### Periods
 
-Under **Game format** you choose how many periods there are and how long they last. **+ Own…** makes a new one, for example 2 × 45 minutes. Three periods is the most.
+Under **Game format** you choose how many periods there are and how long they are. **+ Own…** makes a new one, for example 2 × 45 minutes.
 
 ## Make In-game your own
 
