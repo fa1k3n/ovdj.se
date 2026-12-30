@@ -9,7 +9,7 @@ other: /manual/felsokning/
 |---|---|
 | No sound | Is a **blue frame** round the screen? Press the headphones button. Is there a **red dot** at Mixer? Something is muted. Is the amplifier on? |
 | "Sound lost on …" | Put the sound card's cable back, or press **Switch to standby**. |
-| **Offline — reconnecting…** | The music goes on. Use another screen, or go to the computer with OV DJ Engine. The app connects again by itself. |
+| **Offline — reconnecting…** | The music goes on. Use another device, or go to the computer with OV DJ Engine. The app connects again by itself. |
 | "Not delivered · press again" | The press did not arrive. Press again. It never plays late by itself. |
 | The wrong song | **Stop now**, and then the right shortcut. |
 | **MISSING** | The file is gone from the music folder. Press another shortcut. |

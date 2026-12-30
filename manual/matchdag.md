@@ -67,7 +67,7 @@ För ishockeymatcher i Sverige kan OV DJ läsa förbundets matchtjänst, OVR. I 
 
 {% include shot.html f="game-sheet" alt="Matchprotokollet under genvägarna: mål, utvisningar och timeout" %}
 
-Klicka på en rad när den är uppläst, så stryks den på alla skärmar. Håll in den i tre sekunder för att ångra. OVR är 10 till 25 sekunder efter, så starta mållåten själv.
+Klicka på en rad när den är uppläst, så stryks den på alla enheter. Håll in den i tre sekunder för att ångra. OVR är 10 till 25 sekunder efter, så starta mållåten själv.
 
 ## Efter matchen
 

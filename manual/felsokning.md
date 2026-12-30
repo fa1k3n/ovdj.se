@@ -9,7 +9,7 @@ other: /en/manual/troubleshooting/
 |---|---|
 | Inget ljud | Är det en **blå ram** runt skärmen? Tryck på hörlursknappen. Är det en **röd prick** vid Mixer? Något är tystat. Är förstärkaren på? |
 | "Ljudet försvann på …" | Sätt tillbaka ljudkortets kabel, eller tryck på **Byt till reserven**. |
-| **Ingen kontakt** | Musiken fortsätter. Använd en annan skärm, eller gå till datorn med OV DJ Engine. Appen ansluter igen av sig själv. |
+| **Ingen kontakt** | Musiken fortsätter. Använd en annan enhet, eller gå till datorn med OV DJ Engine. Appen ansluter igen av sig själv. |
 | "Kom inte fram · tryck igen" | Trycket kom inte fram. Tryck igen. Det spelas aldrig för sent av sig självt. |
 | Fel låt | **Stoppa nu**, och sedan rätt genväg. |
 | **SAKNAS** | Filen är borta från musikmappen. Tryck på en annan genväg. |

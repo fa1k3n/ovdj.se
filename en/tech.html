@@ -10,12 +10,12 @@ other: /teknik/
 <h1>The tech behind OV&nbsp;DJ</h1>
 <p class="lead">For you who wonder what happens when somebody presses Home goal. You need none of this to play music at a game.</p>
 <p><a class="btn" href="https://github.com/fa1k3n/ovdj">The source on GitHub</a></p>
-<img class="shot" src="/img/en/tech.svg" width="1200" height="724" alt="The screens OV DJ Desktop, OV DJ Web and Companion talk OVCP to OV DJ Engine, which reads the music folder, Spotify and OVR and plays to the arena's loudspeakers" style="margin-top:46px">
+<img class="shot" src="/img/en/tech.svg" width="1200" height="724" alt="OV DJ Desktop, OV DJ Web and Companion talk OVCP to OV DJ Engine, which reads the music folder, Spotify and OVR and plays to the arena's loudspeakers" style="margin-top:46px">
 </section>
 
 <section id="engine">
 <h2>OV DJ Engine</h2>
-<p class="sub">One program in Rust on the computer at the loudspeakers. It owns the music and the game. The screens only show what it says, so a phone can die without the song dying too.</p>
+<p class="sub">One program in Rust on the computer at the loudspeakers. It owns the music and the game. The devices only show what it says, so a phone can die without the song dying too.</p>
 <ul class="f">
 <li><b>Rules without a world</b>The core gets the command and the time, and gives replies, events and audio instructions. It touches no network, disk or sound card, so any game can be played again exactly.</li>
 <li><b>Lanes as layers</b>A higher layer covers a lower one. That is how the break music goes silent for a goal song and comes back where it was.</li>
@@ -33,11 +33,11 @@ other: /teknik/
 &lt; RES 7 202 PLAY OK
 &lt; 101 PLAY
 &lt; {"layer":"1-60","clip":"goals/rock-the-rink","position":24000,"length":198000}</code></pre>
-<p class="sub">Every screen gets the event. The number after REQ means that a command sent again after a break is only done once. A screen on another computer is paired with a PIN. <a href="https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md">The whole protocol</a></p>
+<p class="sub">Every device gets the event. The number after REQ means that a command sent again after a break is only done once. Another device is paired with a PIN. <a href="https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md">The whole protocol</a></p>
 </section>
 
 <section id="screens">
-<h2>Screens and controllers</h2>
+<h2>Apps and controllers</h2>
 <ul class="f">
 <li><b>OV DJ Desktop</b>Qt 6, in C++ and QML. For Fedora Linux and Windows.</li>
 <li><b>OV DJ Web</b>A web page that OV DJ Engine serves, for phones and tablets. It can be put on the home screen as an app.</li>
@@ -64,7 +64,7 @@ other: /teknik/
 
 <section id="ovr">
 <h2>Game data from OVR</h2>
-<p class="sub">For Swedish hockey games, OV DJ Engine reads the public pages of the federation's game service every ten seconds and compares them with the time before. Score, clock, goals, penalties and teams go to every screen. OVR is a little behind, so the goal button is yours to press. The game clock can also be set and started by hand.</p>
+<p class="sub">For Swedish hockey games, OV DJ Engine reads the public pages of the federation's game service every ten seconds and compares them with the time before. Score, clock, goals, penalties and teams go to every device. OVR is a little behind, so the goal button is yours to press. The game clock can also be set and started by hand.</p>
 </section>
 
 <section id="pi">

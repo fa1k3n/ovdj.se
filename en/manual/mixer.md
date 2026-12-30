@@ -31,4 +31,4 @@ Press the round headphones button at the top. The screen turns blue and says **H
 
 ## If the sound is lost
 
-If the sound card's cable comes out, a red bar says so on every screen. If the setup file has a standby output, the bar has a button that moves the music there. In **Setup › Sound** you can choose that it moves by itself.
+If the sound card's cable comes out, a red bar says so on every device. If the setup file has a standby output, the bar has a button that moves the music there. In **Setup › Sound** you can choose that it moves by itself.

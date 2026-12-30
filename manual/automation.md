@@ -28,7 +28,7 @@ Lägg till **Mållåt vid mål**. Skriv en spelares nummer, tryck på **Välj en
 
 ## Larm
 
-Ett larm är en list på alla skärmar med några ord, ofta med en nedräkning. Tryck på den för att stänga den på din skärm. Arenan hör aldrig ett larm. Stream Deck kan ha en knapp för dem, och du kan få en mjuk signal i hörlurarna.
+Ett larm är en list på alla enheter med några ord, ofta med en nedräkning. Tryck på den för att stänga den på din enhet. Arenan hör aldrig ett larm. Stream Deck kan ha en knapp för dem, och du kan få en mjuk signal i hörlurarna.
 
 ## Skriv ett eget skript
 
@@ -37,7 +37,7 @@ Ett skript är en liten textfil i språket [Lua](https://www.lua.org). Spara den
 - Fedora: `~/.config/ovdj/scripts`
 - Windows: sidan **Automation & larm** visar mappen under skripten
 
-Är något fel i filen säger listan vad, i rött. Skript ändras bara på den datorn, aldrig från en annan skärm.
+Är något fel i filen säger listan vad, i rött. Skript ändras bara på den datorn, aldrig från en annan enhet.
 
 Det här spelar ett spår, till exempel publiken, några sekunder efter ett mål:
 
