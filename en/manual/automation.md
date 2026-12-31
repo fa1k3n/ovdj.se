@@ -28,7 +28,7 @@ Add **Goal song at a goal**. Write a player's number, press **Choose a song…**
 
 ## Alerts
 
-An alert is a bar on every screen with a few words, often with a countdown. Press it to close it on your screen. The arena never hears an alert. A Stream Deck can have a key for them, and you can have a soft chime in the headphones.
+An alert is a bar on every device with a few words, often with a countdown. Press it to close it on your device. The arena never hears an alert. A Stream Deck can have a key for them, and you can have a soft chime in the headphones.
 
 ## Write a script of your own
 
@@ -37,7 +37,7 @@ A script is a small text file in the language [Lua](https://www.lua.org). Save i
 - Fedora: `~/.config/ovdj/scripts`
 - Windows: the page **Automation & Alerts** shows the folder under the scripts
 
-If something is wrong with the file, the list says what in red. Scripts are changed only on that computer, never from another screen.
+If something is wrong with the file, the list says what in red. Scripts are changed only on that computer, never from another device.
 
 This one plays a lane, for example the crowd, a few seconds after a goal:
 

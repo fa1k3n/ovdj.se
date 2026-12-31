@@ -4,9 +4,9 @@ description: Använd OV DJ från telefoner, surfplattor och andra datorer, para 
 other: /en/manual/phones/
 redirect_from: /manual/lada-och-telefoner/
 ---
-En dator spelar musiken. Den är kopplad till högtalarna och kör **OV DJ Engine**. Allt annat är skärmar som styr den. Om en skärm tappar förbindelsen fortsätter musiken.
+En dator spelar musiken. Den är kopplad till högtalarna och kör **OV DJ Engine**. Allt annat är enheter som styr den: telefoner, surfplattor och datorer. Om en enhet tappar förbindelsen fortsätter musiken.
 
-## Släpp in andra skärmar
+## Släpp in andra enheter
 
 Från början går det bara att styra från datorn med OV DJ Engine. För att släppa in andra skriver du det här i dess [inställningsfil](/manual/default-toml/) och startar om OV DJ Engine:
 
@@ -32,7 +32,7 @@ Använd ett eget nät med lösenord, inte publikens wifi.
 
 1. Anslut till samma nät som datorn med OV DJ Engine.
 2. Öppna `http://ADRESSEN:5271/` i webbläsaren. Adressen får du på datorn med OV DJ Engine, med `hostname -I` på Fedora och `ipconfig` på Windows.
-3. Skriv PIN-koden och ett namn på skärmen.
+3. Skriv PIN-koden och ett namn på enheten.
 
 Lägg den på hemskärmen för att ha den som app: **Dela › Lägg till på hemskärmen** i Safari, **Installera** i Chrome. Ställ in telefonen så att skärmen inte släcks.
 
@@ -42,9 +42,9 @@ Skriv adressen till datorn med OV DJ Engine i **Ställ in › Server** i OV DJ D
 
 ## Para ihop
 
-Varje skärm paras ihop en gång. PIN-koden finns på en skärm som redan är inne: **Ställ in › Server › Para ihop en skärm till** i OV DJ Desktop, eller **⋯ › Parkoppla en skärm till** på en telefon. Den finns också i loggen för OV DJ Engine. En ny PIN-kod kommer var femte minut och efter varje ihopparning.
+Varje enhet paras ihop en gång. PIN-koden finns på en enhet som redan är inne: **Ställ in › Server › Para ihop en enhet till** i OV DJ Desktop, eller **⋯ › Parkoppla en enhet till** på en telefon. Den finns också i loggen för OV DJ Engine. En ny PIN-kod kommer var femte minut och efter varje ihopparning.
 
-**Bara titta** är för en skärm som visar men inte kan ändra något. **Glöm den här datorn**, eller **Glöm den här skärmen**, tar bort en ihopparning.
+**Bara titta** är för en enhet som visar men inte kan ändra något. **Glöm den här datorn**, eller **Glöm den här enheten**, tar bort en ihopparning.
 
 ## Om OV DJ Engine slutar svara
 

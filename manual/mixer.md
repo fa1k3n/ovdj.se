@@ -31,4 +31,4 @@ Tryck på den runda hörlursknappen högst upp. Skärmen blir blå och säger **
 
 ## Om ljudet försvinner
 
-Om ljudkortets kabel åker ur säger en röd list till på alla skärmar. Har inställningsfilen en reservutgång finns en knapp i listen som flyttar musiken dit. I **Ställ in › Ljud** kan du välja att det sker av sig själv.
+Om ljudkortets kabel åker ur säger en röd list till på alla enheter. Har inställningsfilen en reservutgång finns en knapp i listen som flyttar musiken dit. I **Ställ in › Ljud** kan du välja att det sker av sig själv.

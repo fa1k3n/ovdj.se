@@ -10,12 +10,12 @@ other: /en/tech/
 <h1>Tekniken bakom OV&nbsp;DJ</h1>
 <p class="lead">För dig som undrar vad som händer när någon trycker på Hemmamål. Du behöver inget av det här för att spela musik på en match.</p>
 <p><a class="btn" href="https://github.com/fa1k3n/ovdj">Källkoden på GitHub</a></p>
-<img class="shot" src="/img/sv/tech.svg" width="1200" height="724" alt="Skärmarna OV DJ Desktop, OV DJ Web och Companion talar OVCP med OV DJ Engine, som läser musikmappen, Spotify och OVR och spelar i arenans högtalare" style="margin-top:46px">
+<img class="shot" src="/img/sv/tech.svg" width="1200" height="724" alt="OV DJ Desktop, OV DJ Web och Companion talar OVCP med OV DJ Engine, som läser musikmappen, Spotify och OVR och spelar i arenans högtalare" style="margin-top:46px">
 </section>
 
 <section id="engine">
 <h2>OV DJ Engine</h2>
-<p class="sub">Ett program i Rust på datorn vid högtalarna. Det äger musiken och matchen. Skärmarna visar bara vad det säger, så en telefon kan dö utan att låten gör det.</p>
+<p class="sub">Ett program i Rust på datorn vid högtalarna. Det äger musiken och matchen. Enheterna visar bara vad det säger, så en telefon kan dö utan att låten gör det.</p>
 <ul class="f">
 <li><b>Regler utan omvärld</b>Kärnan får kommandot och tiden, och ger svar, händelser och ljudinstruktioner. Den rör varken nät, disk eller ljudkort, så varje match går att spela om exakt.</li>
 <li><b>Spår som lager</b>Ett högre lager täcker ett lägre. Därför kan pausmusiken tystna för en mållåt och komma tillbaka där den var.</li>
@@ -33,11 +33,11 @@ other: /en/tech/
 &lt; RES 7 202 PLAY OK
 &lt; 101 PLAY
 &lt; {"layer":"1-60","clip":"goals/rock-the-rink","position":24000,"length":198000}</code></pre>
-<p class="sub">Varje skärm får händelsen. Numret efter REQ gör att ett kommando som skickas om efter ett avbrott bara utförs en gång. En skärm på en annan dator paras ihop med en PIN-kod. <a href="https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md">Hela protokollet</a></p>
+<p class="sub">Varje enhet får händelsen. Numret efter REQ gör att ett kommando som skickas om efter ett avbrott bara utförs en gång. En annan enhet paras ihop med en PIN-kod. <a href="https://github.com/fa1k3n/ovdj/blob/main/ovcp/README.md">Hela protokollet</a></p>
 </section>
 
 <section id="skarmar">
-<h2>Skärmar och kontroller</h2>
+<h2>Appar och kontroller</h2>
 <ul class="f">
 <li><b>OV DJ Desktop</b>Qt 6, i C++ och QML. För Fedora Linux och Windows.</li>
 <li><b>OV DJ Web</b>En webbsida som OV DJ Engine lämnar ut, för telefoner och surfplattor. Den kan läggas på hemskärmen som en app.</li>
@@ -64,7 +64,7 @@ other: /en/tech/
 
 <section id="ovr">
 <h2>Matchdata från OVR</h2>
-<p class="sub">För svenska hockeymatcher läser OV DJ Engine de öppna sidorna i förbundets matchtjänst var tionde sekund, och jämför med förra gången. Ställning, klocka, mål, utvisningar och lag går till alla skärmar. OVR ligger lite efter, så målknappen trycker du på själv. Matchklockan går också att ställa och starta för hand.</p>
+<p class="sub">För svenska hockeymatcher läser OV DJ Engine de öppna sidorna i förbundets matchtjänst var tionde sekund, och jämför med förra gången. Ställning, klocka, mål, utvisningar och lag går till alla enheter. OVR ligger lite efter, så målknappen trycker du på själv. Matchklockan går också att ställa och starta för hand.</p>
 </section>
 
 <section id="pi">

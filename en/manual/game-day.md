@@ -67,7 +67,7 @@ For hockey games in Sweden, OV DJ can read the league's game service, OVR. In **
 
 {% include shot.html f="game-sheet" alt="The game sheet under the shortcuts: goals, penalties and timeouts" %}
 
-Click a line when it has been read out, and it is struck through on every screen. Hold it for three seconds to undo. OVR is 10 to 25 seconds late, so start the goal song yourself.
+Click a line when it has been read out, and it is struck through on every device. Hold it for three seconds to undo. OVR is 10 to 25 seconds late, so start the goal song yourself.
 
 ## After the game
 

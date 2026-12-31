@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 724" font-family="Barlow, Inter, Segoe UI, Helvetica, Arial, sans-serif">
-<title>OV DJ: skärmar talar OVCP med OV DJ Engine, som spelar musikmappen och Spotify</title>
+<title>OV DJ: enheter talar OVCP med OV DJ Engine, som spelar musikmappen och Spotify</title>
 <defs><marker id="e5fe0d4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5fe0d4"/></marker><marker id="s5fe0d4" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10 0L0 5L10 10z" fill="#5fe0d4"/></marker><marker id="ef0a050" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0a050"/></marker><marker id="sf0a050" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10 0L0 5L10 10z" fill="#f0a050"/></marker><marker id="e4ad07a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4ad07a"/></marker><marker id="s4ad07a" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10 0L0 5L10 10z" fill="#4ad07a"/></marker></defs>
 <rect width="1200" height="724" rx="20" fill="#0d1f26"/>
-<text x="40" y="44" font-size="13" fill="#5fe0d4" font-weight="700" text-anchor="start">SKÄRMAR</text>
+<text x="40" y="44" font-size="13" fill="#5fe0d4" font-weight="700" text-anchor="start">ENHETER</text>
 <text x="1160" y="44" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="end">De visar och skickar kommandon. Hur många som helst, alla i takt.</text>
 <rect x="40" y="60" width="350" height="96" rx="14" fill="#11272f" stroke="#2a4a53" stroke-width="1.5"/>
 <text x="215.0" y="92.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">OV DJ Desktop</text>
@@ -29,7 +29,7 @@
 <text x="64" y="272" font-size="20" fill="#eef3f4" font-weight="700" text-anchor="start">OV DJ Engine</text>
 <text x="1136" y="272" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="end">ett program, på datorn med ljudet</text>
 <rect x="64" y="290" width="1072" height="60" rx="14" fill="#163a41" stroke="#2a4a53" stroke-width="1.5"/>
-<text x="600.0" y="314.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">OVCP: ett nav för alla skärmar</text>
+<text x="600.0" y="314.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">OVCP: ett nav för alla enheter</text>
 <text x="600.0" y="336.0" font-size="14" fill="#9ab0b5" font-weight="400" text-anchor="middle">kommandon in, händelser ut, samma rader på TCP och WebSocket</text>
 <rect x="64" y="364" width="804" height="72" rx="14" fill="#163a41" stroke="#2a4a53" stroke-width="1.5"/>
 <text x="466.0" y="394.0" font-size="18" fill="#eef3f4" font-weight="700" text-anchor="middle">Matchen</text>

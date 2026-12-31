@@ -4,9 +4,9 @@ description: Use OV DJ from phones, tablets and other computers, pair them, and 
 other: /manual/telefoner/
 redirect_from: /en/manual/box-and-phones/
 ---
-One computer plays the music. It is connected to the loudspeakers and runs **OV DJ Engine**. Everything else is a screen that controls it. If a screen loses its connection, the music goes on.
+One computer plays the music. It is connected to the loudspeakers and runs **OV DJ Engine**. Everything else is a device that controls it: a phone, a tablet or a computer. If a device loses its connection, the music goes on.
 
-## Let other screens in
+## Let other devices in
 
 From the start you can only control it from the computer with OV DJ Engine. To let others in, write this in its [setup file](/en/manual/default-toml/) and restart OV DJ Engine:
 
@@ -32,7 +32,7 @@ Use a network of your own with a password, not the audience's Wi-Fi.
 
 1. Join the same network as the computer with OV DJ Engine.
 2. Open `http://THE-ADDRESS:5271/` in the browser. You get the address on the computer with OV DJ Engine, with `hostname -I` on Fedora and `ipconfig` on Windows.
-3. Write the PIN, and a name for the screen.
+3. Write the PIN, and a name for the device.
 
 Put it on the home screen to have it as an app: **Share › Add to Home Screen** in Safari, **Install** in Chrome. Set the phone so that the screen does not go dark.
 
@@ -42,9 +42,9 @@ Write the address of the computer with OV DJ Engine in **Setup › Server** in O
 
 ## Pairing
 
-Each screen is paired once. The PIN is on a screen that is already in: **Setup › Server › Pair another screen** in OV DJ Desktop, or **⋯ › Pair another screen** on a phone. It is also in the log of OV DJ Engine. A new PIN comes every five minutes and after each pairing.
+Each device is paired once. The PIN is on a device that is already in: **Setup › Server › Pair another device** in OV DJ Desktop, or **⋯ › Pair another device** on a phone. It is also in the log of OV DJ Engine. A new PIN comes every five minutes and after each pairing.
 
-**View only** is for a screen that shows and cannot change anything. **Forget this computer**, or **Forget this screen**, takes a pairing away.
+**View only** is for a device that shows and cannot change anything. **Forget this computer**, or **Forget this device**, takes a pairing away.
 
 ## If OV DJ Engine stops answering
 
