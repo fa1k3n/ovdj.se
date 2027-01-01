@@ -1,7 +1,7 @@
 sv:
   home: /
   manual: /manual/
-  nav: [{t: Hockey, u: /hockey/}, {t: Wrestling, u: /wrestling/}, {t: Handboll, u: /handboll/}, {t: Basket, u: /basket/}]
+  nav: [{t: Hockey, u: /hockey/}, {t: Wrestling, u: /wrestling/}, {t: Handboll, u: /handboll/}, {t: Basket, u: /basket/}, {t: Fest, u: /fest/}]
   start: {h: Prova hemma i kväll, p: "OV DJ är gratis, utan konto och utan reklam. Det byggs fortfarande, så spela en låtsasmatch hemma före den riktiga.", id: kom-igang, b: Kom igång, m: Manualen, q: "Nyfiken på hur det fungerar?", t: Tekniken bakom OV DJ, tech: /teknik/}
   man: Manual
   other: In English
@@ -24,7 +24,7 @@ sv:
 en:
   home: /en/
   manual: /en/manual/
-  nav: [{t: Hockey, u: /en/hockey/}, {t: Wrestling, u: /en/wrestling/}, {t: Handball, u: /en/handball/}, {t: Basketball, u: /en/basketball/}]
+  nav: [{t: Hockey, u: /en/hockey/}, {t: Wrestling, u: /en/wrestling/}, {t: Handball, u: /en/handball/}, {t: Basketball, u: /en/basketball/}, {t: Party, u: /en/party/}]
   start: {h: Try it at home tonight, p: "OV DJ is free, with no account and no ads. It is still being built, so play a pretend game at home before the real one.", id: start, b: Get started, m: The manual, q: "Curious how it works?", t: The tech behind OV DJ, tech: /en/tech/}
   man: Manual
   other: På svenska
