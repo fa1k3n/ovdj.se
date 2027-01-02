@@ -8,6 +8,7 @@ GitHub Pages builds it from `main` with Jekyll. Everything is in Swedish and in 
 |---|---|
 | `index.html`, `en/index.html` | The front page |
 | `hockey.html`, `wrestling.html`, `handboll.html`, `basket.html`, and `en/` | A page for each sport, for the person who runs the music. No technology here |
+| `fest.html`, `en/party.html` | The same for a party |
 | `teknik.html`, `en/tech.html` | Everything technical. Linked once, at the bottom of the front page and of each sport page |
 | `box.html`, `en/box.html` | The OV DJ box, which is coming |
 | `_includes/start.html` | The end of each sport page: try it, get started, the tech link |
